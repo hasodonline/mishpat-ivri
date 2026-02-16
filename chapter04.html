@@ -6,10 +6,13 @@
     <title>שיעור 4 — מהרמב"ם אל השולחן ערוך • פדיון שבויים | חוברת לימוד</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-chapter="04">
 
 <!-- Mobile Menu Toggle -->
 <button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
 
 <div class="app-container">
 
@@ -20,10 +23,6 @@
             <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
         </div>
         <div class="sidebar-nav">
-            <a href="chapter01.html" class="nav-chapter">שיעור 1 — מבוא למשפט העברי</a>
-            <a href="chapter02.html" class="nav-chapter">שיעור 2 — אבני דרך במקורות</a>
-            <a href="chapter03.html" class="nav-chapter">שיעור 3 — ממדרשי ההלכה אל הרמב"ם</a>
-            <a href="chapter04.html" class="nav-chapter active">שיעור 4 — מהרמב"ם אל השולחן ערוך</a>
             <a href="#review" class="nav-section">חזרה: ספרות לאחר התלמוד</a>
             <a href="#kiddushin" class="nav-section">דוגמת הקידושין — הרמב"ם</a>
             <a href="#opening-door" class="nav-section">פתיחת דלת חדר העבודה</a>
@@ -40,9 +39,6 @@
             <a href="#pidyon-importance" class="nav-section">חשיבות המצווה</a>
             <a href="#pidyon-limits" class="nav-section">המגבלות — משנה גיטין</a>
             <a href="#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter07.html" class="nav-chapter">שיעור 7 — פורמליזם וגמישות</a>
-            <a href="chapter08.html" class="nav-chapter">שיעור 8 — דיני יושר</a>
-            <a href="chapter09.html" class="nav-chapter">שיעור 9 — לפני משורת הדין</a>
         </div>
     </nav>
 
@@ -772,18 +768,10 @@
             </ul>
         </div>
 
-        <!-- JS -->
-        <script>
-        function toggleSidebar() {
-            document.getElementById('sidebar').classList.toggle('open');
-        }
-        document.querySelectorAll('.sidebar-nav a').forEach(a => {
-            a.addEventListener('click', () => {
-                document.getElementById('sidebar').classList.remove('open');
-            });
-        });
-        </script>
     </main>
 </div>
+
+<script src="nav.js"></script>
+
 </body>
 </html>

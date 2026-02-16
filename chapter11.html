@@ -6,10 +6,12 @@
     <title>שיעור 11 — הערמה, סמכות חכמים ומחלוקת | חוברת לימוד</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-chapter="11">
 
 <!-- Mobile Menu Toggle -->
 <button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
 
 <div class="app-container">
 
@@ -20,10 +22,6 @@
             <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
         </div>
         <div class="sidebar-nav">
-            <a href="chapter01.html" class="nav-chapter">שיעור 1 — מבוא למשפט העברי</a>
-            <a href="chapter02.html" class="nav-chapter">שיעור 2 — אבני דרך במקורות</a>
-            <a href="chapter07.html" class="nav-chapter">שיעור 7 — פורמליזם וגמישות</a>
-            <a href="chapter11.html" class="nav-chapter active">שיעור 11 — סמכות חכמים ומחלוקת</a>
             <a href="#harama-review" class="nav-section">חזרה: הערמה — קידושי הערמה</a>
             <a href="#chametz-issur" class="nav-section">איסור חמץ בפסח</a>
             <a href="#chametz-sale" class="nav-section">מכירת חמץ — מהתלמוד לימינו</a>
@@ -729,18 +727,8 @@
             </ul>
         </div>
 
-        <!-- Standard JS at bottom -->
-        <script>
-        function toggleSidebar() {
-            document.getElementById('sidebar').classList.toggle('open');
-        }
-        document.querySelectorAll('.sidebar-nav a').forEach(a => {
-            a.addEventListener('click', () => {
-                document.getElementById('sidebar').classList.remove('open');
-            });
-        });
-        </script>
     </main>
 </div>
+<script src="nav.js"></script>
 </body>
 </html>

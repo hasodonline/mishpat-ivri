@@ -11,6 +11,9 @@
 <!-- Mobile Menu Toggle -->
 <button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
 
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
 <div class="app-container">
 
     <!-- Sidebar / Table of Contents -->
@@ -20,103 +23,79 @@
             <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
         </div>
         <div class="sidebar-nav">
-            <a href="chapter01.html" class="nav-chapter">שיעור 1 — מבוא למשפט העברי</a>
-            <a href="chapter01.html#logistics" class="nav-section">נהלי הקורס</a>
-            <a href="chapter01.html#what-is" class="nav-section">מה זה "משפט עברי"?</a>
-            <a href="chapter01.html#continuity" class="nav-section">המשכיות המשפט העברי</a>
-            <a href="chapter01.html#why-study" class="nav-section">למה ללמוד משפט עברי?</a>
-            <a href="chapter01.html#national" class="nav-section">שיטת משפט לאומית</a>
-            <a href="chapter01.html#comparative" class="nav-section">שיטת משפט משווה</a>
-            <a href="chapter01.html#practical" class="nav-section">רלוונטיות פרקטית</a>
-            <a href="chapter01.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter02.html" class="nav-chapter">שיעור 2 — אבני דרך במקורות</a>
-            <a href="chapter02.html#mikra" class="nav-section">תקופת המקרא</a>
-            <a href="chapter02.html#tannaim" class="nav-section">תקופת התנאים</a>
-            <a href="chapter02.html#midrash" class="nav-section">מדרשי הלכה</a>
-            <a href="chapter02.html#midot" class="nav-section">כללי פרשנות</a>
-            <a href="chapter02.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter03.html" class="nav-chapter">שיעור 3 — ממדרשי ההלכה אל הרמב"ם</a>
-            <a href="chapter03.html#mishna-method" class="nav-section">שיטת המשנה מול המדרש</a>
-            <a href="chapter03.html#rabbi-yehuda" class="nav-section">רבי יהודה הנשיא</a>
-            <a href="chapter03.html#amoraim" class="nav-section">תקופת האמוראים</a>
-            <a href="chapter03.html#rambam" class="nav-section">הרמב"ם</a>
-            <a href="chapter03.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter04.html" class="nav-chapter">שיעור 4 — מהרמב"ם אל השולחן ערוך</a>
-            <a href="chapter04.html#raavad" class="nav-section">הביקורת: הראב"ד</a>
-            <a href="chapter04.html#tur" class="nav-section">הטור — ארבעה טורים</a>
-            <a href="chapter04.html#16th-century" class="nav-section">קודפיקציות המאה ה-16</a>
-            <a href="chapter04.html#pidyon" class="nav-section">פדיון שבויים</a>
-            <a href="chapter04.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter07.html" class="nav-chapter">שיעור 7 — פורמליזם וגמישות</a>
-            <a href="chapter07.html#chazaka-talmud" class="nav-section">חזקת השנים — הדיון התלמודי</a>
-            <a href="chapter07.html#ketuba-intro" class="nav-section">כתובה — מהי?</a>
-            <a href="chapter07.html#why-formalist" class="nav-section">למה פורמליזם?</a>
-            <a href="chapter07.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter08.html" class="nav-chapter">שיעור 8 — דיני יושר</a>
-            <a href="chapter08.html#mintzer" class="nav-section">בג"ץ מינצר</a>
-            <a href="chapter08.html#five-categories" class="nav-section">חמש קטגוריות דיני יושר</a>
-            <a href="chapter08.html#midat-sdom" class="nav-section">קופין על מידת סדום</a>
-            <a href="chapter08.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter09.html" class="nav-chapter">שיעור 9 — לפני משורת הדין</a>
-            <a href="chapter09.html#shulchani" class="nav-section">השולחני — חוות דעת שגויה</a>
-            <a href="chapter09.html#common-thread" class="nav-section">ניתוח זילברג — הקו המשותף</a>
-            <a href="chapter09.html#patur-dinei-adam" class="nav-section">פטור בדיני אדם, חייב בדיני שמיים</a>
-            <a href="chapter09.html#ruach-chachamim" class="nav-section">רוח חכמים נוחה</a>
-            <a href="chapter09.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter10.html" class="nav-chapter">שיעור 10 — נורמות יושר והערמה</a>
-            <a href="chapter10.html#kitan-story" class="nav-section">פסק דין קיטן נגד וייס</a>
-            <a href="chapter10.html#mizrachi-case" class="nav-section">בנק המזרחי נגד אפללו</a>
-            <a href="chapter10.html#haarama-intro" class="nav-section">הערמה הלכתית</a>
-            <a href="chapter10.html#summary" class="nav-section">סיכום וחזרה</a>
-            <a href="chapter11.html" class="nav-chapter">שיעור 11 — סמכות חכמים ומחלוקת</a>
+            <!-- nav.js generates chapter links here -->
         </div>
     </nav>
 
     <!-- Main Content -->
     <main class="main-content">
-        <p style="text-align:center; color: var(--text-muted); margin-bottom: 30px; font-size: 0.9rem;">
-            חוברת לימוד מקיפה מתוך הקורס "מבוא למשפט עברי" — ד"ר תילה אלון, המרכז האקדמי למשפט ועסקים
+        <div class="chapter-header">
+            <div class="chapter-number">חוברת לימוד</div>
+            <h2>מבוא למשפט עברי</h2>
+            <div class="chapter-meta">ד"ר תילה אלון • המרכז האקדמי למשפט ועסקים</div>
+        </div>
+
+        <p class="index-subtitle">
+            חוברת לימוד מקיפה מתוך הקורס "מבוא למשפט עברי" — בחרו שיעור כדי להתחיל
         </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter01.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 1 — מבוא למשפט העברי</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter02.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 2 — אבני דרך במקורות הרשומיים</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter03.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 3 — ממדרשי ההלכה אל הרמב"ם</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter07.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 7 — פורמליזם וגמישות</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter08.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 8 — דיני יושר במשפט העברי</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter09.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 9 — לפני משורת הדין ומעבר לה</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter10.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 10 — נורמות יושר במשפט הישראלי והערמה הלכתית</a>
-        </p>
-        <p style="text-align:center; margin-bottom: 20px;">
-            <a href="chapter11.html" style="display:inline-block; background: var(--primary); color:white; padding: 14px 32px; border-radius: 8px; text-decoration:none; font-weight:600; font-size:1.05rem;">שיעור 11 — סמכות חכמים ומחלוקת</a>
-        </p>
-        <p style="text-align:center; color: var(--text-muted); font-size:0.85rem;">שיעורים נוספים יתווספו בקרוב</p>
+
+        <div class="chapter-grid">
+            <a href="chapter01.html" class="chapter-card">
+                <div class="card-number">שיעור 1</div>
+                <div class="card-title">מבוא למשפט העברי</div>
+            </a>
+            <a href="chapter02.html" class="chapter-card">
+                <div class="card-number">שיעור 2</div>
+                <div class="card-title">אבני דרך במקורות הרשומיים</div>
+            </a>
+            <a href="chapter03.html" class="chapter-card">
+                <div class="card-number">שיעור 3</div>
+                <div class="card-title">ממדרשי ההלכה אל הרמב"ם</div>
+            </a>
+            <a href="chapter04.html" class="chapter-card">
+                <div class="card-number">שיעור 4</div>
+                <div class="card-title">מהרמב"ם אל השולחן ערוך</div>
+            </a>
+            <a href="chapter05.html" class="chapter-card">
+                <div class="card-number">שיעור 5</div>
+                <div class="card-title">פדיון שבויים — מהתלמוד לימינו</div>
+            </a>
+            <a href="chapter06.html" class="chapter-card">
+                <div class="card-number">שיעור 6</div>
+                <div class="card-title">שבויי מלחמה, פורמליזם וגמישות</div>
+            </a>
+            <a href="chapter07.html" class="chapter-card">
+                <div class="card-number">שיעור 7</div>
+                <div class="card-title">פורמליזם וגמישות במשפט העברי</div>
+            </a>
+            <a href="chapter08.html" class="chapter-card">
+                <div class="card-number">שיעור 8</div>
+                <div class="card-title">דיני יושר במשפט העברי</div>
+            </a>
+            <a href="chapter09.html" class="chapter-card">
+                <div class="card-number">שיעור 9</div>
+                <div class="card-title">לפני משורת הדין ומעבר לה</div>
+            </a>
+            <a href="chapter10.html" class="chapter-card">
+                <div class="card-number">שיעור 10</div>
+                <div class="card-title">נורמות יושר במשפט הישראלי והערמה הלכתית</div>
+            </a>
+            <a href="chapter11.html" class="chapter-card">
+                <div class="card-number">שיעור 11</div>
+                <div class="card-title">הערמה, סמכות חכמים ומחלוקת</div>
+            </a>
+            <a href="chapter12.html" class="chapter-card">
+                <div class="card-number">שיעור 12</div>
+                <div class="card-title">הכרעת מחלוקות וסיכום הקורס</div>
+            </a>
+        </div>
+
+        <p class="index-footer">12 שיעורים מתומללים ומעובדים</p>
     </main>
 
 </div>
 
-<script>
-function toggleSidebar() {
-    document.getElementById('sidebar').classList.toggle('open');
-}
-// Close sidebar on link click (mobile)
-document.querySelectorAll('.sidebar-nav a').forEach(a => {
-    a.addEventListener('click', () => {
-        document.getElementById('sidebar').classList.remove('open');
-    });
-});
-</script>
+<script src="nav.js"></script>
 
 </body>
 </html>

@@ -6,10 +6,12 @@
     <title>שיעור 10 — נורמות יושר במשפט הישראלי והערמה הלכתית | חוברת לימוד</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-chapter="10">
 
 <!-- Mobile Menu Toggle -->
 <button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
 
 <div class="app-container">
 
@@ -20,27 +22,22 @@
             <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
         </div>
         <div class="sidebar-nav">
-            <a href="chapter01.html" class="nav-chapter">שיעור 1 — מבוא למשפט העברי</a>
-            <a href="chapter02.html" class="nav-chapter">שיעור 2 — אבני דרך במקורות</a>
-            <a href="chapter07.html" class="nav-chapter">שיעור 7 — פורמליזם וגמישות</a>
-            <a href="chapter10.html" class="nav-chapter active">שיעור 10 — נורמות יושר והערמה</a>
-            <a href="chapter11.html" class="nav-chapter">שיעור 11 — סמכות חכמים ומחלוקת</a>
             <a href="#intro" class="nav-section">רקע: ארגז דיני היושר</a>
-            <a href="#kitan-story" class="nav-section">פסק דין קיטן נגד וייס — הסיפור</a>
+            <a href="#kitan-story" class="nav-section">פסק דין קיטן נגד וייס</a>
             <a href="#kitan-analysis" class="nav-section">ניתוח כותרת פסק הדין</a>
-            <a href="#elon-opinion" class="nav-section">דעת המיעוט של אלון</a>
-            <a href="#shamgar-opposition" class="nav-section">התנגדות שמגר</a>
+            <a href="#elon-opinion" class="nav-section">דעת המיעוט של השופט אלון</a>
+            <a href="#shamgar-opposition" class="nav-section">התנגדות שמגר וחשין</a>
             <a href="#mizrachi-case" class="nav-section">בנק המזרחי נגד אפללו</a>
-            <a href="#shapira-critique" class="nav-section">ביקורת רון שפירא</a>
-            <a href="#development" class="nav-section">התפתחות העיקרון בפסיקה</a>
+            <a href="#shapira-critique" class="nav-section">ביקורת פרופ' רון שפירא</a>
+            <a href="#development" class="nav-section">התפתחות העיקרון</a>
             <a href="#court-examples" class="nav-section">דוגמאות להמלצות שיפוטיות</a>
-            <a href="#labor-court" class="nav-section">בית הדין לעבודה ותום לב</a>
-            <a href="#family-law" class="nav-section">דיני יושר בדיני משפחה</a>
+            <a href="#labor-court" class="nav-section">בית הדין לעבודה</a>
+            <a href="#family-law" class="nav-section">דיני משפחה — מזונות ילדים</a>
             <a href="#nevo-tool" class="nav-section">כלי חיפוש: נבו</a>
-            <a href="#yosher-summary" class="nav-section">סיכום: נורמות היושר</a>
-            <a href="#haarama-intro" class="nav-section">הערמה — מבוא</a>
+            <a href="#yosher-summary" class="nav-section">סיכום ביניים: נורמות היושר</a>
+            <a href="#haarama-intro" class="nav-section">הערמה הלכתית — מבוא</a>
             <a href="#haarama-legitimacy" class="nav-section">הערמה ככלי לגיטימי</a>
-            <a href="#truma-background" class="nav-section">רקע: תרומה וכהנים</a>
+            <a href="#truma-background" class="nav-section">רקע: תרומה ומעשרות</a>
             <a href="#tarfon" class="nav-section">קידושי הערמה — רבי תרפון</a>
             <a href="#summary" class="nav-section">סיכום השיעור</a>
         </div>
@@ -701,34 +698,7 @@
 
 </div>
 
-<script>
-function toggleSidebar() {
-    document.getElementById('sidebar').classList.toggle('open');
-}
-document.querySelectorAll('.sidebar-nav a').forEach(a => {
-    a.addEventListener('click', () => {
-        document.getElementById('sidebar').classList.remove('open');
-    });
-});
-// Highlight active section on scroll
-const sections = document.querySelectorAll('.section, .chapter-summary, .review-box');
-const navLinks = document.querySelectorAll('.sidebar-nav .nav-section');
-window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 100;
-        if (pageYOffset >= sectionTop) {
-            current = section.getAttribute('id');
-        }
-    });
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === '#' + current) {
-            link.classList.add('active');
-        }
-    });
-});
-</script>
+<script src="nav.js"></script>
 
 </body>
 </html>

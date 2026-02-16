@@ -6,10 +6,12 @@
     <title>שיעור 7 — פורמליזם וגמישות במשפט העברי | חוברת לימוד</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-chapter="07">
 
 <!-- Mobile Menu Toggle -->
 <button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<!-- Sidebar Overlay -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
 
 <div class="app-container">
 
@@ -20,14 +22,6 @@
             <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
         </div>
         <div class="sidebar-nav">
-            <a href="chapter01.html" class="nav-chapter">שיעור 1 — מבוא למשפט העברי</a>
-            <a href="chapter02.html" class="nav-chapter">שיעור 2 — אבני דרך במקורות</a>
-            <a href="chapter03.html" class="nav-chapter">שיעור 3 — ממדרשי ההלכה אל הרמב"ם</a>
-            <a href="chapter07.html" class="nav-chapter active">שיעור 7 — פורמליזם וגמישות</a>
-            <a href="chapter08.html" class="nav-chapter">שיעור 8 — דיני יושר</a>
-            <a href="chapter09.html" class="nav-chapter">שיעור 9 — לפני משורת הדין</a>
-            <a href="chapter10.html" class="nav-chapter">שיעור 10 — נורמות יושר והערמה</a>
-            <a href="chapter11.html" class="nav-chapter">שיעור 11 — סמכות חכמים ומחלוקת</a>
             <a href="#intro" class="nav-section">חזרה: פורמליזם וגמישות</a>
             <a href="#chazaka-review" class="nav-section">חזקת השנים — רקע</a>
             <a href="#chazaka-talmud" class="nav-section">הדיון התלמודי — רבה ואביי</a>
@@ -688,34 +682,7 @@
 
 </div>
 
-<script>
-function toggleSidebar() {
-    document.getElementById('sidebar').classList.toggle('open');
-}
-document.querySelectorAll('.sidebar-nav a').forEach(a => {
-    a.addEventListener('click', () => {
-        document.getElementById('sidebar').classList.remove('open');
-    });
-});
-// Highlight active section on scroll
-const sections = document.querySelectorAll('.section, .chapter-summary, .review-box');
-const navLinks = document.querySelectorAll('.sidebar-nav .nav-section');
-window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 100;
-        if (pageYOffset >= sectionTop) {
-            current = section.getAttribute('id');
-        }
-    });
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === '#' + current) {
-            link.classList.add('active');
-        }
-    });
-});
-</script>
+<script src="nav.js"></script>
 
 </body>
 </html>
