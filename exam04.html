@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבחן 4 — סמכות חכמים, מחלוקות וסיכום | חוברת לימוד</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-chapter="e04">
+
+<button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-container">
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1>מבוא למשפט עברי</h1>
+            <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
+        </div>
+        <div class="sidebar-nav">
+            <a href="#intro" class="nav-section">הוראות</a>
+            <a href="#q1" class="nav-section">שאלות 1–6</a>
+            <a href="#q7" class="nav-section">שאלות 7–12</a>
+            <a href="#q13" class="nav-section">שאלות 13–18</a>
+            <a href="#q19" class="nav-section">שאלות 19–24</a>
+            <a href="#q25" class="nav-section">שאלות 25–30</a>
+            <a href="#score-section" class="nav-section">תוצאה</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="chapter-header">
+            <div class="chapter-number">מבחן 4</div>
+            <h2>סמכות חכמים, מחלוקות וסיכום</h2>
+            <div class="chapter-meta">שיעורים 10–12 • 30 שאלות אמריקאיות</div>
+        </div>
+
+        <div class="quiz-intro" id="intro">
+            <h4>הוראות</h4>
+            <p>בחרו את התשובה הנכונה מבין ארבע האפשרויות. לאחר סיום, לחצו על "בדוק תשובות".</p>
+            <p>המבחן מכסה את שיעורים 10–12: נורמות יושר במשפט הישראלי והערמה הלכתית, סמכות חכמים ומחלוקת, הכרעת מחלוקות וסיכום הקורס.</p>
+        </div>
+
+        <div class="quiz-progress">
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="progress-fill"></div></div>
+            <div class="quiz-progress-text" id="progress-text">0 / 30</div>
+        </div>
+
+        <!-- Q1 --><div class="quiz-question" id="q1" data-correct="ד">
+            <div class="quiz-question-number">שאלה 1</div>
+            <div class="quiz-question-text">סעיף 39 לחוק החוזים (חלק כללי) קובע:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כל חוזה שנעשה ללא עדים — בטל</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בית המשפט רשאי לבטל חוזה מטעמי צדק אף ללא עילה חוקית</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>צד שהפר חוזה חייב לפצות את הצד השני בכפל</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חובת תום לב — בקיום חוזה ובשימוש בזכות הנובעת ממנו, יש לנהוג בדרך מקובלת ובתום לב</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb1">סעיף 39 לחוק החוזים (חלק כללי) קובע חובת תום לב (good faith) בקיום חוזה — מקביל רעיונית לנורמות היושר במשפט העברי.</div>
+        </div>
+
+        <!-- Q2 --><div class="quiz-question" id="q2" data-correct="א">
+            <div class="quiz-question-number">שאלה 2</div>
+            <div class="quiz-question-text">מהי הערמה הלכתית?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>פעולה משפטית-טכנית שעוקפת את התוצאה הלא רצויה של כלל פורמליסטי, תוך שמירה על המסגרת ההלכתית</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שקר שמותר לומר לפני בית הדין כדי להגן על נאשם</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>ביטול הלכה ישנה על ידי תקנה חדשה של הסנהדרין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מנהג מקומי שסותר את ההלכה הרשמית</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb2">הערמה = פיקציה משפטית / עקיפה טכנית. לא משנים את הכלל עצמו, אלא מוצאים דרך לעבוד סביבו תוך שמירה על המסגרת הפורמלית.</div>
+        </div>
+
+        <!-- Q3 --><div class="quiz-question" id="q3" data-correct="ב">
+            <div class="quiz-question-number">שאלה 3</div>
+            <div class="quiz-question-text">מכירת חמץ לפני פסח היא דוגמה ל:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>תקנה מפורשת של הסנהדרין שבוטלה לאחר חורבן הבית</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הערמה הלכתית — מכירה פורמלית של החמץ לנוכרי כדי לעקוף את איסור "בל יראה ובל ימצא"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>ביטול ממשי של איסור החמץ בתקופת הגאונים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מנהג אשכנזי בלבד שאינו מקובל בקהילות ספרד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb3">מכירת חמץ = הערמה קלאסית: המכירה פורמלית (החמץ נשאר פיזית אצלך), אבל הלכתית הוא כבר לא שלך ואתה לא עובר על "בל יראה ובל ימצא".</div>
+        </div>
+
+        <!-- Q4 --><div class="quiz-question" id="q4" data-correct="ג">
+            <div class="quiz-question-number">שאלה 4</div>
+            <div class="quiz-question-text">הפרוזבול הוא תקנה של:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>רבן גמליאל — כדי לכפות על סרבני גט</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבי יהודה הנשיא — כדי לאפשר גביית מיסים בשנת שמיטה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הלל הזקן — כדי לאפשר מתן הלוואות סמוך לשנת השמיטה, על ידי העברת החוב לבית הדין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הרמב"ם — כדי לפתור בעיות מסחר בין יהודים לנוכרים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb4">הפרוזבול = תקנת הלל הזקן. העברת החוב לבית הדין — חובות של בית הדין לא נשמטים בשביעית. כך נשמר תמריץ ההלוואות.</div>
+        </div>
+
+        <!-- Q5 --><div class="quiz-question" id="q5" data-correct="ד">
+            <div class="quiz-question-number">שאלה 5</div>
+            <div class="quiz-question-text">סיפור "תנורו של עכנאי" עוסק במחלוקת בין:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>בית הלל ובית שמאי בנושא ברכות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבי עקיבא ורבי ישמעאל בנושא מידות הדרשה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>רב ושמואל בנושא דיני ממונות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>רבי אליעזר וחכמים בנושא טהרת תנור שנבנה מחתיכות נפרדות</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb5">תנורו של עכנאי: רבי אליעזר טען שהתנור טהור, החכמים טענו שהוא טמא. רבי אליעזר הביא ניסים כהוכחה, אך החכמים דחו אותם.</div>
+        </div>
+
+        <!-- Q6 --><div class="quiz-question" id="q6" data-correct="א">
+            <div class="quiz-question-number">שאלה 6</div>
+            <div class="quiz-question-text">אילו ניסים הביא רבי אליעזר כהוכחה לעמדתו בסיפור תנורו של עכנאי?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חרוב נעקר ממקומו, אמת המים זרמה לאחור, כותלי בית המדרש נטו ליפול, ובת קול יצאה מהשמיים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>אש ירדה מן השמיים, רעידת אדמה, ענן כיסה את בית המדרש</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מופתים בשדה ובים — בדומה למכות מצרים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ספר תורה נפתח מעצמו לפסוק התומך בדעתו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb6">ארבעת הניסים: חרוב נעקר, אמת המים החזירה, כותלי בית המדרש נטו, ובת קול אמרה "מה לכם אצל רבי אליעזר שהלכה כמותו בכל מקום."</div>
+        </div>
+
+        <!-- Q7 --><div class="quiz-question" id="q7" data-correct="ב">
+            <div class="quiz-question-number">שאלה 7</div>
+            <div class="quiz-question-text">מי אמר "לא בשמיים היא" בסיפור תנורו של עכנאי?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>רבי עקיבא</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבי יהושע</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>רבי אליעזר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>רבן גמליאל</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb7">רבי יהושע עמד על רגליו וגער: "לא בשמיים היא!" — התורה ניתנה לבני אדם, והכרעות הלכתיות נקבעות על ידי חכמים, לא על ידי ניסים.</div>
+        </div>
+
+        <!-- Q8 --><div class="quiz-question" id="q8" data-correct="ג">
+            <div class="quiz-question-number">שאלה 8</div>
+            <div class="quiz-question-text">"ניצחוני בניי, ניצחוני בניי" — מי אמר את הביטוי הזה, ומה המשמעות?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>רבן גמליאל — לאחר שרבי יהושע קיבל את סמכותו בקידוש החודש</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבי אליעזר — בהודאה שטעה בפסיקתו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הקדוש ברוך הוא — בחיוך, הכרה שבני אדם קובעים את ההלכה ולא השמיים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>משה רבנו — כשמסר את סמכות הפסיקה ליהושע בן נון</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb8">הקדוש ברוך הוא אמר בחיוך: "ניצחוני בניי, ניצחוני בניי." ההכרה האלוהית שהתורה נמסרה לבני אדם, והם מכריעים — לא השמיים.</div>
+        </div>
+
+        <!-- Q9 --><div class="quiz-question" id="q9" data-correct="ד">
+            <div class="quiz-question-number">שאלה 9</div>
+            <div class="quiz-question-text">מה קרה לרבי אליעזר לאחר סיפור תנורו של עכנאי?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>התמנה לראש הסנהדרין כי ניסים הוכיחו את צדקתו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חזר בו מעמדתו וקיבל את דעת הרוב</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>נבחר כאב בית דין בזכות ניסיונו הרב</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הוטל עליו נידוי (חרם) כיוון שסירב לקבל את הכרעת הרוב</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb9">רבי אליעזר נודה (הוחרם) — לא בגלל שטעה, אלא בגלל שסירב לקבל את הכרעת הרוב. רבן גמליאל הוא שהטיל את הנידוי.</div>
+        </div>
+
+        <!-- Q10 --><div class="quiz-question" id="q10" data-correct="א">
+            <div class="quiz-question-number">שאלה 10</div>
+            <div class="quiz-question-text">"כל מחלוקת שהיא לשם שמיים — סופה להתקיים" — מהי הדוגמה למחלוקת לשם שמיים?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מחלוקת הלל ושמאי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מחלוקת קורח ועדתו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מחלוקת רבי עקיבא ורומי</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מחלוקת שאול ודוד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb10">מחלוקת לשם שמיים = הלל ושמאי: שני הצדדים מחפשים את האמת, לא כוח אישי. "סופה להתקיים" — שתי הדעות נשמרות לדורות.</div>
+        </div>
+
+        <!-- Q11 --><div class="quiz-question" id="q11" data-correct="ג">
+            <div class="quiz-question-number">שאלה 11</div>
+            <div class="quiz-question-text">מהי הדוגמה למחלוקת שאינה לשם שמיים?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מחלוקת בית הלל ובית שמאי על סדר ברכות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מחלוקת רב ושמואל בדיני ממונות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מחלוקת קורח ועדתו</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מחלוקת חכמי אשכנז וחכמי ספרד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb11">מחלוקת שלא לשם שמיים = קורח ועדתו: מניעים אישיים של כוח ושלטון, לא חיפוש האמת. "אין סופה להתקיים."</div>
+        </div>
+
+        <!-- Q12 --><div class="quiz-question" id="q12" data-correct="ב">
+            <div class="quiz-question-number">שאלה 12</div>
+            <div class="quiz-question-text">כלל "ספק דאורייתא לחומרא" משמעו:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>ספק בדין מדרבנן — הולכים לצד המחמיר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ספק בדין מן התורה — הולכים לצד המחמיר</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>ספק בכל דין — הולכים לצד המחמיר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אין ספק — הולכים תמיד לצד המקל</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb12">ספק דאורייתא לחומרא = כשיש ספק בדין מהתורה, פוסקים לצד המחמיר. לעומת זאת: ספק דרבנן לקולא = ספק בדין חכמים → לצד המקל.</div>
+        </div>
+
+        <!-- Q13 --><div class="quiz-question" id="q13" data-correct="ד">
+            <div class="quiz-question-number">שאלה 13</div>
+            <div class="quiz-question-text">כלל ההכרעה "רב ושמואל" קובע:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הלכה כרב בכל תחום ושמואל נדחה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הלכה כשמואל בכל תחום ורב נדחה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>בדיני ממונות — הלכה כרב; באיסור והיתר — הלכה כשמואל</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>בדיני ממונות — הלכה כשמואל; באיסור והיתר — הלכה כרב</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb13">כלל מתודולוגי-אישי: דיני ממונות = הלכה כשמואל; איסור והיתר = הלכה כרב. כל אחד מומחה בתחומו.</div>
+        </div>
+
+        <!-- Q14 --><div class="quiz-question" id="q14" data-correct="א">
+            <div class="quiz-question-number">שאלה 14</div>
+            <div class="quiz-question-text">הכלל "יחיד ורבים — הלכה כרבים" מבוסס על:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הפסוק "אחרי רבים להטות" (שמות כ"ג) — הרוב קובע</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>תקנה של הסנהדרין מתקופת בית שני</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הנחיה של הרמב"ם במשנה תורה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מנהג שהתפתח בתקופת הגאונים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb14">"אחרי רבים להטות" (שמות כ"ג) — המקור לכלל הרוב. שני הסברים: הרוב צודק (חוכמת ההמונים) + הרוב קובע (מנגנון פרקטי).</div>
+        </div>
+
+        <!-- Q15 --><div class="quiz-question" id="q15" data-correct="ג">
+            <div class="quiz-question-number">שאלה 15</div>
+            <div class="quiz-question-text">עקביא בן מהללאל:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חזר בו מעמדותיו כדי להתמנות לאב בית דין</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הכריע מחלוקת בין בית הלל ובית שמאי לטובת בית שמאי</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>סירב לחזור בו מארבע הלכות גם תמורת מינוי לאב בית דין — אמר "מוטב להיקרא שוטה" — ונודה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>היה הראשון שתיקן את הפרוזבול</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb15">עקביא בן מהללאל סירב לחזור בו מארבע הלכות אפילו תמורת מינוי לאב בית דין. אמר: "מוטב להיקרא שוטה כל ימיי ולא להיעשות שעה אחת רשע לפני המקום." נודה.</div>
+        </div>
+
+        <!-- Q16 --><div class="quiz-question" id="q16" data-correct="ב">
+            <div class="quiz-question-number">שאלה 16</div>
+            <div class="quiz-question-text">מה אמר עקביא בן מהללאל לבנו על ערש דווי?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>"המשך להחזיק בארבע ההלכות שלי ואל תוותר"</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>"אתה — חזור בך, כי אתה שמעת מפי יחיד מול מרובים, ויחיד ורבים הלכה כרבים"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>"פנה לרבן גמליאל ובקש ממנו להסיר את הנידוי"</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>"אל תלמד הלכה מפי רבים אלא רק מפי חכם אחד"</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb16">עקביא לבנו: אני שמעתי מפי מרובים (ולכן אחזתי בדעתי) — אבל אתה שמעת ממני, יחיד. ויחיד ורבים — הלכה כרבים. לכן: חזור בך.</div>
+        </div>
+
+        <!-- Q17 --><div class="quiz-question" id="q17" data-correct="ד">
+            <div class="quiz-question-number">שאלה 17</div>
+            <div class="quiz-question-text">מצוות קידוש החודש:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מצווה שניתנה רק בימי בית המקדש ובוטלה לאחר חורבנו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>המצווה האחרונה שניתנה לבני ישראל לפני הכניסה לארץ</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מצווה מדרבנן שתוקנה בתקופת הגאונים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>המצווה הראשונה שבני ישראל מצווים בה — קביעת ראש חודש על פי עדים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb17">קידוש החודש = המצווה הראשונה. עדים מעידים על מולד הירח, הסנהדרין מכריזה על ראש חודש, משואות מועברות מהר להר.</div>
+        </div>
+
+        <!-- Q18 --><div class="quiz-question" id="q18" data-correct="א">
+            <div class="quiz-question-number">שאלה 18</div>
+            <div class="quiz-question-text">מהו ההפרש בין שנת חמה לשנת לבנה?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כ-11 ימים — שנת חמה כ-365 ימים, שנת לבנה כ-354 ימים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>כ-30 ימים — שנת חמה 365, שנת לבנה 335</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>כ-5 ימים — שנת חמה 365, שנת לבנה 360</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אין הפרש — שתיהן 365 ימים בדיוק</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb18">שנת חמה ≈ 365.25 ימים, שנת לבנה ≈ 354 ימים. הפרש של כ-11 ימים. כדי שפסח יחול תמיד באביב — מעברים שנה (מוסיפים חודש אדר נוסף).</div>
+        </div>
+
+        <!-- Q19 --><div class="quiz-question" id="q19" data-correct="ג">
+            <div class="quiz-question-number">שאלה 19</div>
+            <div class="quiz-question-text">בסיפור רבן גמליאל ורבי יהושע, מה גזר רבן גמליאל על רבי יהושע?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>לצום ביום שרבי יהושע חשב שהוא ראש השנה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>להביא קרבן נוסף לבית המקדש</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>לבוא אליו עם מקלו ומעותיו ביום הכיפורים שחל לפי חשבונו של רבי יהושע — כלומר, לחלל את יום הכיפורים "שלו"</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>להכריז בציבור שהוא חוזר בו מדבריו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb19">"גוזרני עליך שתבוא אצלי במקלך ובמעותיך ביום הכיפורים שחל להיות בחשבונך" — חלל את יום הכיפורים שלך כדי להוכיח שאתה מקבל את הכרעת הסנהדרין.</div>
+        </div>
+
+        <!-- Q20 --><div class="quiz-question" id="q20" data-correct="ב">
+            <div class="quiz-question-number">שאלה 20</div>
+            <div class="quiz-question-text">כיצד ניחם רבי עקיבא את רבי יהושע?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הסביר לו שהעדים אולי לא שיקרו כי יש מצבים שבהם הירח לא נראה גם אם קיים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הביא את הפסוק "אלה מועדי ה' אשר תקראו אותם" — אתם (בני אדם) קובעים את המועדים, בין בזמנן ובין שלא בזמנן</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>אמר לו שרבן גמליאל עומד להתפטר בקרוב</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הציע לו לערער על ההחלטה בפני הסנהדרין הגדולה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb20">רבי עקיבא: "אשר תקראו אותם" — אתם (בני אדם) קובעים. בין בזמנן בין שלא בזמנן — אין לי מועדות אלא אלו. אמת אנושית מול אמת אסטרונומית.</div>
+        </div>
+
+        <!-- Q21 --><div class="quiz-question" id="q21" data-correct="ד">
+            <div class="quiz-question-number">שאלה 21</div>
+            <div class="quiz-question-text">מה עשה רבי יהושע בסופו של דבר?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>סירב לציית ונודה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ברח מיבנה כדי לא לחלל את יום הכיפורים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שלח שליח במקומו עם מקל ומעות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הלך ליבנה עם מקלו ומעותיו — ורבן גמליאל עמד ונשקו על ראשו ואמר: "רבי בחכמה ותלמידי שקיבלת דבריי"</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb21">רבי יהושע נטל מקלו ומעותיו והלך ליבנה. רבן גמליאל נשקו: "בוא בשלום, רבי ותלמידי! רבי — בחכמה, ותלמידי — שקיבלת דבריי."</div>
+        </div>
+
+        <!-- Q22 --><div class="quiz-question" id="q22" data-correct="א">
+            <div class="quiz-question-number">שאלה 22</div>
+            <div class="quiz-question-text">מדוע סיפור רבן גמליאל ורבי יהושע (קידוש החודש) נחשב ל"אקדח המעשן" של תנורו של עכנאי?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>רבי יהושע כבר למד בסיפור קידוש החודש (הירח — ממש בשמיים!) שהאמת המוסדית גוברת על האמת השמיימית — ולכן הוא זה שאמר "לא בשמיים היא"</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבן גמליאל השתמש באותו נימוק בשני הסיפורים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שני הסיפורים עוסקים באותה הלכה ספציפית</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>רבי אליעזר היה נוכח בשני הסיפורים וסירב לקבל את ההכרעה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb22">רבי יהושע כבר חווה את ההכרעה: הירח (ממש בשמיים) לא קובע — בית הדין קובע. ולכן בתנורו של עכנאי, כשבת קול ירדה, הוא ידע: "לא בשמיים היא!"</div>
+        </div>
+
+        <!-- Q23 --><div class="quiz-question" id="q23" data-correct="ג">
+            <div class="quiz-question-number">שאלה 23</div>
+            <div class="quiz-question-text">למה משמרים את דעת המיעוט בספרות ההלכה? (שתי סיבות)</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כדי לכבד את החכם שאמר אותה + כדי להקל על הדורות הבאים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>כדי לסבך את לימוד ההלכה + כדי ליצור מראית עין של פלורליזם</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>"לבטלן" — להראות שנדונה ונדחתה, ו"שמא תצטרך להם שעה" — שמא יהיה צורך בה בעתות מצוקה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>כדי לאפשר ערעור על כל פסק דין + כדי שהדיין יבחר מה שנוח לו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb23">שתי סיבות: (א) "לבטלן" — לתעד שהייתה דעה כזו, שנדונה ונדחתה. (ב) "שמא תצטרך להם שעה" — בשעת דחק ניתן להסתמך על דעת מיעוט לגיטימית. דוגמה: כפיית גט בימינו.</div>
+        </div>
+
+        <!-- Q24 --><div class="quiz-question" id="q24" data-correct="ב">
+            <div class="quiz-question-number">שאלה 24</div>
+            <div class="quiz-question-text">"הלכתא כבתראי" — הכלל קובע:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הלכה תמיד כפוסק הקדום ביותר כי הוא הקרוב ביותר להתגלות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>עדיפות לפוסק המאוחר כרונולוגית באותה שכבת זמן — לא בין שכבות שונות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הלכה כמי שכתב את הפירוש האחרון, גם אם הוא מתקופה מאוחרת בהרבה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הלכה כאחרון רק בדיני ממונות, לא באיסור והיתר</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb24">הלכתא כבתראי = עדיפות לפוסק המאוחר באותה שכבה. בין אמוראים — האמורא המאוחר. אבל גאון לא עדיף על אמורא — ההיררכיה בין השכבות נשמרת.</div>
+        </div>
+
+        <!-- Q25 --><div class="quiz-question" id="q25" data-correct="ד">
+            <div class="quiz-question-number">שאלה 25</div>
+            <div class="quiz-question-text">רבי יוחנן אמר: "ליבן של ראשונים — כפתחו של אולם, ואנו..." — כיצד תיאר את דורו?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>"כשער המלך" — גדולים אף יותר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>"כפתח של חדר" — קצת קטנים יותר</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>"כפתח של בית מדרש" — שווים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>"כנקב מחט סדקית" — כחור של מחט, זעירים לעומתם</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb25">רבי יוחנן: "ליבן של ראשונים כפתחו של אולם, ואנו — אם לא כנקב מחט סדקית." ביטוי לתפיסה ההיררכית-כרונולוגית: ירידת הדורות.</div>
+        </div>
+
+        <!-- Q26 --><div class="quiz-question" id="q26" data-correct="א">
+            <div class="quiz-question-number">שאלה 26</div>
+            <div class="quiz-question-text">משל הננס והענק — מי השתמש בו וממאיפה?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הריד (רבי ישעיה דיטרני), מאיטליה, המאה ה-12</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הרמב"ם, ממצרים, המאה ה-12</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>רש"י, מצרפת, המאה ה-11</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הרמ"א, מפולין, המאה ה-16</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb26">הריד (רבי ישעיה דיטרני) מאיטליה, המאה ה-12: "כך אנחנו — ננסים, רוכבים על צוארי הענקים." גייס משל ממקור נוצרי להסביר הלכתא כבתראי.</div>
+        </div>
+
+        <!-- Q27 --><div class="quiz-question" id="q27" data-correct="ג">
+            <div class="quiz-question-number">שאלה 27</div>
+            <div class="quiz-question-text">מהי המשמעות של משל הננס והענק?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הפוסקים המאוחרים גדולים יותר מהקדומים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>אין טעם לחזור לפוסקים הקדומים כי הם מיושנים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>פוסקים מאוחרים רואים רחוק יותר לא כי הם גדולים יותר, אלא כי הם נשענים על הידע המצטבר של קודמיהם</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>כל פוסק צריך להתחיל מאפס ולא להסתמך על אחרים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb27">"אנחנו עדיין ננסים, והם עדיין ענקים, אבל ברגע שאנחנו רוכבים על כתפיהם — יש לנו יתרון. מפני שראינו חוכמתם, ואנו מעמיקים עליה — לא שאנו גדולים מהם."</div>
+        </div>
+
+        <!-- Q28 --><div class="quiz-question" id="q28" data-correct="ב">
+            <div class="quiz-question-number">שאלה 28</div>
+            <div class="quiz-question-text">מהו הסייג של הרמ"א על "הלכתא כבתראי"?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הכלל חל רק בדיני ממונות ולא באיסור והיתר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>אם הפוסק המאוחר לא הכיר את הדעה הקודמת — אין לו עדיפות, כמו ננס שלא טיפס על כתפי הענק</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הכלל חל רק על פוסקים אשכנזיים ולא על ספרדיים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הכלל בוטל מאז כתיבת השולחן ערוך</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb28">הרמ"א: אם תשובת גאון לא הייתה ידועה, ופוסקים מאוחרים חלקו עליו בלי להכיר אותה — אין להם עדיפות. ננס שלא טיפס על הענק — אין לו יתרון.</div>
+        </div>
+
+        <!-- Q29 --><div class="quiz-question" id="q29" data-correct="א">
+            <div class="quiz-question-number">שאלה 29</div>
+            <div class="quiz-question-text">מה ההבדל בין הגישה האשכנזית (הרמ"א) לספרדית (ר' יוסף קארו) בנושא "הלכתא כבתראי"?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הרמ"א מרחיב את הכלל גם אחרי תקופת הגאונים; ר' יוסף קארו פוסק על פי רוב מתוך שלושת עמודי ההוראה (ריף, רמב"ם, רא"ש) ללא התחשבות בכרונולוגיה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הרמ"א דוחה את הכלל לחלוטין; ר' יוסף קארו מקבל אותו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הרמ"א מצמצם את הכלל לתקופת התנאים; ר' יוסף קארו מרחיב אותו</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אין הבדל — שניהם מקבלים את הכלל באופן זהה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb29">הרמ"א: הלכתא כבתראי גם אחרי הגאונים — נותן עדיפות לפוסקים מאוחרים. ר"י קארו: פוסק על פי רוב מתוך ריף, רמב"ם, רא"ש — לא משנה מי מוקדם.</div>
+        </div>
+
+        <!-- Q30 --><div class="quiz-question" id="q30" data-correct="ד">
+            <div class="quiz-question-number">שאלה 30</div>
+            <div class="quiz-question-text">רבי אברהם בנו של הרמב"ם הסביר את היתרון של הפוסק המאוחר כך:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הפוסק המאוחר חכם יותר מקודמיו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הפוסק המאוחר קרוב יותר לגאולה ולכן יש לו סייעתא דשמייא</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הפוסק המאוחר כותב בשפה ברורה יותר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>המאוחר מקבל בצורה מובנת מה שהקודם טרח עליו — ולכן מתפנה לבירור מה שלא ביררו הקודם ולהסיק מה שלא הסיקו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb30">רבי אברהם בן הרמב"ם: "המאוחר מקבל בצורה מובנת מה שהקודם כבר טרח עליו — הוא מתפנה לבירור מה שלא ביררו הקודם, ולהסיק מה שלא הסיקו." אפקט מצטבר של ידע.</div>
+        </div>
+
+        <button class="quiz-btn" id="submit-btn" onclick="submitQuiz()">בדוק תשובות</button>
+
+        <div class="quiz-score" id="score-section">
+            <h3>תוצאה</h3>
+            <div class="score-number" id="score-number">0 / 30</div>
+            <div class="score-label" id="score-label"></div>
+            <div class="score-bar"><div class="score-fill" id="score-fill"></div></div>
+            <button class="quiz-btn reset-btn" onclick="resetQuiz()">נסו שוב</button>
+        </div>
+
+    </main>
+</div>
+
+<script src="nav.js"></script>
+<script>
+function selectOption(el) {
+    var q = el.closest('.quiz-question');
+    if (q.classList.contains('answered-correct') || q.classList.contains('answered-wrong')) return;
+    q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected'); });
+    el.classList.add('selected');
+    var total = document.querySelectorAll('.quiz-question').length;
+    var answered = document.querySelectorAll('.quiz-option.selected').length;
+    document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+    document.getElementById('progress-text').textContent = answered + ' / ' + total;
+}
+function submitQuiz() {
+    var qs = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    qs.forEach(function(q) {
+        var correct = q.getAttribute('data-correct');
+        var sel = q.querySelector('.quiz-option.selected');
+        var fb = q.querySelector('.quiz-feedback');
+        q.querySelectorAll('.quiz-option').forEach(function(o) {
+            o.classList.add('disabled');
+            if (o.getAttribute('data-value') === correct) o.classList.add('correct');
+        });
+        if (sel && sel.getAttribute('data-value') === correct) {
+            score++;
+            q.classList.add('answered-correct');
+            if (fb) fb.classList.add('correct', 'show');
+        } else {
+            if (sel) sel.classList.add('wrong');
+            q.classList.add('answered-wrong');
+            if (fb) fb.classList.add('wrong', 'show');
+        }
+    });
+    document.getElementById('submit-btn').style.display = 'none';
+    var ss = document.getElementById('score-section');
+    ss.classList.add('show');
+    document.getElementById('score-number').textContent = score + ' / ' + qs.length;
+    var pct = Math.round(score / qs.length * 100);
+    document.getElementById('score-label').textContent = pct + '%' + (pct >= 85 ? ' — מצוין!' : pct >= 70 ? ' — טוב מאוד!' : pct >= 55 ? ' — לא רע, כדאי לחזור על החומר' : ' — מומלץ לחזור על החומר');
+    setTimeout(function() { document.getElementById('score-fill').style.width = pct + '%'; }, 100);
+    ss.scrollIntoView({ behavior: 'smooth' });
+}
+function resetQuiz() {
+    document.querySelectorAll('.quiz-question').forEach(function(q) {
+        q.classList.remove('answered-correct', 'answered-wrong');
+        q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected', 'correct', 'wrong', 'disabled'); });
+        var fb = q.querySelector('.quiz-feedback');
+        if (fb) fb.classList.remove('show', 'correct', 'wrong');
+    });
+    document.getElementById('score-section').classList.remove('show');
+    document.getElementById('submit-btn').style.display = '';
+    document.getElementById('score-fill').style.width = '0%';
+    document.getElementById('progress-fill').style.width = '0%';
+    document.getElementById('progress-text').textContent = '0 / ' + document.querySelectorAll('.quiz-question').length;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

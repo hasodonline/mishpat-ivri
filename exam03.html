@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבחן 3 — פורמליזם, גמישות ודיני יושר | חוברת לימוד</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-chapter="e03">
+
+<button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-container">
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1>מבוא למשפט עברי</h1>
+            <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
+        </div>
+        <div class="sidebar-nav">
+            <a href="#intro" class="nav-section">הוראות</a>
+            <a href="#q1" class="nav-section">שאלות 1–6</a>
+            <a href="#q7" class="nav-section">שאלות 7–12</a>
+            <a href="#q13" class="nav-section">שאלות 13–18</a>
+            <a href="#q19" class="nav-section">שאלות 19–24</a>
+            <a href="#q25" class="nav-section">שאלות 25–30</a>
+            <a href="#score-section" class="nav-section">תוצאה</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="chapter-header">
+            <div class="chapter-number">מבחן 3</div>
+            <h2>פורמליזם, גמישות ודיני יושר</h2>
+            <div class="chapter-meta">שיעורים 7–9 • 30 שאלות אמריקאיות</div>
+        </div>
+
+        <div class="quiz-intro" id="intro">
+            <h4>הוראות</h4>
+            <p>בחרו את התשובה הנכונה מבין ארבע האפשרויות. לאחר סיום, לחצו על "בדוק תשובות".</p>
+            <p>המבחן מכסה את שיעורים 7–9: פורמליזם וגמישות במשפט העברי, דיני יושר במשפט העברי, ולפני משורת הדין ומעבר לה.</p>
+        </div>
+
+        <div class="quiz-progress">
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="progress-fill"></div></div>
+            <div class="quiz-progress-text" id="progress-text">0 / 30</div>
+        </div>
+
+        <!-- Q1 --><div class="quiz-question" id="q1" data-correct="ג">
+            <div class="quiz-question-number">שאלה 1</div>
+            <div class="quiz-question-text">המשפט העברי מתואר כשיטת משפט:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>גמישה ביותר — הדיין חופשי לפסוק על פי שיקול דעתו ללא כללים מחייבים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מאזנת באופן שווה בין פורמליזם לגמישות ללא העדפה ברורה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>אולטרה-פורמליסטית — כללים נוקשים, מדויקים ומחייבים, שלעיתים מובילים לתוצאות קשות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פורמליסטית בדיני ממונות בלבד, ואילו בדיני איסור והיתר היא גמישה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb1">המשפט העברי הוא אולטרה-פורמליסטי: כללים מדויקים ונוקשים שחלים באופן אחיד, גם כשהתוצאה קשה.</div>
+        </div>
+
+        <!-- Q2 --><div class="quiz-question" id="q2" data-correct="א">
+            <div class="quiz-question-number">שאלה 2</div>
+            <div class="quiz-question-text">הביטוי "כל מידת חכמים כן היא" משמעו:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כל המידות שקבעו חכמים הן מדויקות ואין לסטות מהן אף לא בשיעור מזערי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חכמים קבעו עקרונות כלליים שהדיין רשאי לפרש לפי שיקול דעתו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>כל הכרעה של חכמים ניתנת לערעור בפני הרכב גדול יותר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חכמים הכריעו תמיד ברוב דעות ולא ביחיד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb2">"כל מידת חכמים כן היא" — שיעורים שנקבעו הם מדויקים ומחייבים, ולא ניתן להקל בהם אפילו כמלוא הנימה.</div>
+        </div>
+
+        <!-- Q3 --><div class="quiz-question" id="q3" data-correct="ד">
+            <div class="quiz-question-number">שאלה 3</div>
+            <div class="quiz-question-text">מי שרוצה לטבול במקווה על פי ההלכה צריך:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מקווה שמכיל לפחות 30 סאה של מים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מקווה שמכיל לפחות 50 סאה של מים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מקווה שמכיל 40 סאה או קרוב לכך — גם 39 סאה מספיקים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מקווה שמכיל בדיוק 40 סאה — חסר קורטוב אחד ואי אפשר לטבול</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb3">40 סאה — טובל. חסר קורטוב (= יחידת מידה מזערית) — לא טובל. דוגמה מובהקת לפורמליזם הנוקשה של המשפט העברי.</div>
+        </div>
+
+        <!-- Q4 --><div class="quiz-question" id="q4" data-correct="ב">
+            <div class="quiz-question-number">שאלה 4</div>
+            <div class="quiz-question-text">רבי ירמיה הורחק מבית המדרש כיוון ש:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חלק חזיתית על תנאים וטען שהמשנה שגויה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>העלה שאלות גבול מתמשכות שבחנו את גבולות המידות המדויקות שקבעו חכמים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>סירב לקבל את סמכות ראש הישיבה ופרש מהסנהדרין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פסק הלכה בניגוד לרוב החכמים בנושא דיני ממונות</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb4">רבי ירמיה שאל שאלות גבול (מקרי קצה) על שיעורים מדויקים — למשל, "מה אם הרגל בפנים והגוף בחוץ?" — עד שהוציאוהו מבית המדרש.</div>
+        </div>
+
+        <!-- Q5 --><div class="quiz-question" id="q5" data-correct="ג">
+            <div class="quiz-question-number">שאלה 5</div>
+            <div class="quiz-question-text">חזקת השנים (חזקת שלוש שנים) במשפט העברי קובעת:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מי שהחזיק בקרקע שלוש שנים חייב לשלם שכירות לבעלים המקורי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>לאחר שלוש שנים מתבטל כל חוב כספי בין שני צדדים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מי שהחזיק בקרקע שלוש שנים ללא מחאה — נוצרת חזקה שהקרקע שלו, גם ללא שטר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מי שהחזיק בקרקע שלוש שנים מקבל את הקרקע גם אם הבעלים מחה כל הזמן</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb5">חזקת שלוש שנים: מי שהחזיק בקרקע 3 שנים רצופות ללא מחאה של הבעלים — יש לו חזקת בעלות, גם אם אין בידו שטר.</div>
+        </div>
+
+        <!-- Q6 --><div class="quiz-question" id="q6" data-correct="ד">
+            <div class="quiz-question-number">שאלה 6</div>
+            <div class="quiz-question-text">מהם שני סכומי הכתובה הבסיסיים שנקבעו בהלכה?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>100 זוז לבתולה ו-50 זוז לאלמנה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>400 זוז לבתולה ו-200 זוז לאלמנה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>200 זוז לכל אישה ללא הבחנה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>200 זוז לבתולה ו-100 זוז (מנה) לאלמנה או גרושה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb6">כתובה: 200 זוז לבתולה, 100 זוז (= מנה) לאלמנה או גרושה. שיעורים מדויקים ופורמליסטיים.</div>
+        </div>
+
+        <!-- Q7 --><div class="quiz-question" id="q7" data-correct="א">
+            <div class="quiz-question-number">שאלה 7</div>
+            <div class="quiz-question-text">משה זילברג הבחין בין שני סוגי נורמות:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>נורמות התנהגות (איך לנהוג) לעומת נורמות שיפוט (מה בית הדין יפסוק)</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>נורמות דאורייתא (מהתורה) לעומת נורמות דרבנן (מחכמים)</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>נורמות אישיות (בין אדם למקום) לעומת נורמות חברתיות (בין אדם לחברו)</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>נורמות מקומיות (נוהג מקום) לעומת נורמות אוניברסליות (הלכה כללית)</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb7">זילברג הבחין בין נורמות התנהגות (behavioral norms — מנחות כיצד לנהוג) לנורמות שיפוט (adjudication norms — מנחות את בית הדין מה לפסוק).</div>
+        </div>
+
+        <!-- Q8 --><div class="quiz-question" id="q8" data-correct="ב">
+            <div class="quiz-question-number">שאלה 8</div>
+            <div class="quiz-question-text">הפסוק "ועשית הישר והטוב" שימש בסיס ל:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חובת צדקה — לתת מעשר לעניים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>תקנות מפורשות בדיני יושר, כגון דינא דבר מצרא ושומא הדרא לעולם</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>פטור מתשלום נזיקין במקרים של אונס</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>איסור גביית ריבית בין יהודים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb8">הרמב"ן פירש "ועשית הישר והטוב" כמקור לתקנות יושר מפורשות, ובראשן דינא דבר מצרא ושומא הדרא לעולם.</div>
+        </div>
+
+        <!-- Q9 --><div class="quiz-question" id="q9" data-correct="ג">
+            <div class="quiz-question-number">שאלה 9</div>
+            <div class="quiz-question-text">דינא דבר מצרא הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>זכות השכן למנוע בנייה על קרקע צמודה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חובת המוכר להוזיל מחיר לשכן הצמוד</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>זכות קדימה של בעל הקרקע הגובלת לרכוש קרקע שכנה הנמכרת</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חובת השכנים לחלוק בהוצאות גדר משותפת</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb9">דינא דבר מצרא = דין בן המצר: כשמוכרים קרקע, לבעל הקרקע הגובלת יש זכות קדימה לרכוש אותה. תקנת יושר מפורשת.</div>
+        </div>
+
+        <!-- Q10 --><div class="quiz-question" id="q10" data-correct="א">
+            <div class="quiz-question-number">שאלה 10</div>
+            <div class="quiz-question-text">שומא הדרא לעולם — משמעות הכלל:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>נכס שנלקח מבעל חוב (עוקל) — הבעלים המקורי יכול לפדות אותו בכל עת כשיהיה לו כסף</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>כל שומה של נכס בבית הדין חייבת להתעדכן מדי שנה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>אדם שמכר נכס תמיד יכול לבטל את המכירה ולקנות אותו בחזרה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>בית הדין חייב לבחון מחדש כל פסק דין בעניין ממון לאחר שנה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb10">שומא הדרא לעולם: נכס שעוקל לטובת נושה — הבעלים יכול תמיד לפדות אותו כשיהיה לו כסף. תקנת יושר שנגזרת מ"ועשית הישר והטוב".</div>
+        </div>
+
+        <!-- Q11 --><div class="quiz-question" id="q11" data-correct="ד">
+            <div class="quiz-question-number">שאלה 11</div>
+            <div class="quiz-question-text">העיקרון "קופין על מידת סדום" חל כאשר:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אדם גורם נזק ישיר לרכוש חברו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>אדם מסרב למלא צוואה של קרוב משפחה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>אדם מבקש פיצוי על נזק עקיף שנגרם לו</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אדם מסרב לאפשר לחברו ליהנות ממשהו, למרות שהוא עצמו אינו מפסיד מכך</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb11">"קופין על מידת סדום" — כופים על אדם שמתנהג כאנשי סדום: מסרב לתת הנאה לאחר כשהוא עצמו אינו חוסר כלום ("זה נהנה וזה אינו חוסר").</div>
+        </div>
+
+        <!-- Q12 --><div class="quiz-question" id="q12" data-correct="ב">
+            <div class="quiz-question-number">שאלה 12</div>
+            <div class="quiz-question-text">סמנו את המשפט הנכון לגבי מדרג דיני היושר במשפט העברי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>לפני משורת הדין נמצא בדרגת האכיפה הגבוהה ביותר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>תקנות מפורשות (כגון דינא דבר מצרא) נמצאות בדרגה הגבוהה ביותר, ורוח חכמים נוחה — בנמוכה ביותר</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>פטור בדיני אדם וחייב בדיני שמיים נמצא בדרגה הגבוהה ביותר כי הוא כולל ענישה אלוהית</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אין מדרג — כל דיני היושר שווים ברמת האכיפה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb12">המדרג מגבוה לנמוך: (1) תקנות מפורשות, (2) קופין על מידת סדום, (3) לפני משורת הדין, (4) פטור בדיני אדם וחייב בדיני שמיים, (5) רוח חכמים נוחה/אינה נוחה.</div>
+        </div>
+
+        <!-- Q13 --><div class="quiz-question" id="q13" data-correct="ג">
+            <div class="quiz-question-number">שאלה 13</div>
+            <div class="quiz-question-text">מהו שולחני?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שופט בבית הדין שאחראי על דיני ממונות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>סופר שכותב שטרות וכתובות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מומחה שנותן חוות דעת על מטבעות — האם הן טובות או רעות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>נותן הלוואות בריבית מותרת על פי ההלכה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb13">שולחני = מומחה למטבעות, שבודק אם מטבע טובה או רעה (מזויפת/פגומה). רב פפא דן בחיובו לפצות על טעות.</div>
+        </div>
+
+        <!-- Q14 --><div class="quiz-question" id="q14" data-correct="א">
+            <div class="quiz-question-number">שאלה 14</div>
+            <div class="quiz-question-text">רב פפא יישב את הסתירה בין שתי ברייתות בנושא שולחני שטעה, כך:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>"אומן" = אומן דלוקס (שאין למעלה ממנו) — פטור; "הדיוט" = מקצוען רגיל — חייב כי היה צריך להפנות למומחה גבוה יותר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שולחני שטעה בכוונה — חייב; שטעה בשוגג — פטור</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שולחני שקיבל שכר — חייב; שעבד בחינם — פטור</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ברייתא אחת עוסקת בזמן בית המקדש והשנייה לאחריו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb14">רב פפא: "אומן" = אומן דלוקס (כמו נחו ועיזו) שאין גבוה ממנו — פטור כי הטעות בלתי נמנעת. "הדיוט" = מקצוען שיש גבוה ממנו — חייב.</div>
+        </div>
+
+        <!-- Q15 --><div class="quiz-question" id="q15" data-correct="ד">
+            <div class="quiz-question-number">שאלה 15</div>
+            <div class="quiz-question-text">בג"ץ מינצר קשור לנושא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>פדיון שבויים — עסקת חילופי שבויים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חוק יסודות המשפט וסימן 46</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>סמכות חכמים וכפיית גט</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>יישום עקרון "ועשית הישר והטוב" כמקור לדיני יושר בבית המשפט הישראלי</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb15">בג"ץ מינצר — בית המשפט הישראלי השתמש בפסוק "ועשית הישר והטוב" כמקור השראה לדיני יושר במשפט הישראלי.</div>
+        </div>
+
+        <!-- Q16 --><div class="quiz-question" id="q16" data-correct="ג">
+            <div class="quiz-question-number">שאלה 16</div>
+            <div class="quiz-question-text">רבי ישמעאל ברבי יוסי סיפר כי פגש סבל (נושא משאות) בדרך. מה קרה?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הסבל ביקש ממנו הלוואה ורבי ישמעאל נתן לו מכספו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הסבל ביקש פסק הלכה ורבי ישמעאל פסק לו לפנים משורת הדין</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הסבל היה צריך עזרה בפריקה וטעינה, ורבי ישמעאל עזר לו למרות שהיה פטור כ"זקן ואינו לפי כבודו"</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הסבל גנב ממנו ורבי ישמעאל ויתר על הגניבה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb16">רבי ישמעאל ברבי יוסי היה פטור מפריקה וטעינה כי היה "זקן ואינו לפי כבודו" — ובכל זאת עזר לסבל ואף שילם לו. לפנים משורת הדין.</div>
+        </div>
+
+        <!-- Q17 --><div class="quiz-question" id="q17" data-correct="ב">
+            <div class="quiz-question-number">שאלה 17</div>
+            <div class="quiz-question-text">רבי חיה היה שולחני בדרגת אומן דלוקס. כיצד נהג לפנים משורת הדין?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>סירב לקבל תשלום על שירותיו כשולחני</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>פיצה אישה על דינר רע שנתן לה, למרות שכאומן דלוקס היה פטור מפיצוי על טעות בלתי נמנעת</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>החזיר מטבעות מזויפות למלך למרות שיכל לשמור אותן</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ויתר על חוב שהגיע לו ממלווה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb17">רבי חיה (דודו של רב) היה אומן דלוקס — פטור מפיצוי על טעות בלתי נמנעת. בכל זאת פיצה אישה על דינר רע. לפנים משורת הדין.</div>
+        </div>
+
+        <!-- Q18 --><div class="quiz-question" id="q18" data-correct="ד">
+            <div class="quiz-question-number">שאלה 18</div>
+            <div class="quiz-question-text">אביו של שמואל מצא חמורים במדבר. מה עשה?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>לקח אותם מייד כי במדבר הכל הפקר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חיפש את הבעלים, לא מצא, והעביר אותם לבית הדין</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>לקח אותם אחרי 12 חודשים (ייאוש), ולא החזיר אותם כשהבעלים הופיע</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>לקח אותם אחרי 12 חודשים (ייאוש), אך כשהבעלים הופיע — החזיר אותם לפנים משורת הדין</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb18">אחרי 12 חודשים — ייאוש, מותר לקחת. אביו של שמואל לקח, אך כשהבעלים הגיע והזהה את חמוריו — החזיר בכל זאת. לפנים משורת הדין.</div>
+        </div>
+
+        <!-- Q19 --><div class="quiz-question" id="q19" data-correct="א">
+            <div class="quiz-question-number">שאלה 19</div>
+            <div class="quiz-question-text">הביטוי "המתנדב מקצץ בנטיעות" (זילברג) מתאר:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מי שנוהג לפנים משורת הדין מוותר על חריג פוטר וחוזר לעיקר המחייב</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מי שכופה על אחרים לנהוג בצדק מקצץ את הרוע בשורשיו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מי שמתנדב לעזור לאחרים מפסיד את רכושו</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מי שמתנדב בצבא נהנה מפטור ממיסים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb19">זילברג: "המתנדב מקצץ בנטיעות" — מוותר על ה"ענפים" (הפטורים היוצאים מן הדופן) וחוזר ל"גזע" (החיוב הבסיסי). "התחשבות מרצון, לא בנוף אלא בגזע."</div>
+        </div>
+
+        <!-- Q20 --><div class="quiz-question" id="q20" data-correct="ג">
+            <div class="quiz-question-number">שאלה 20</div>
+            <div class="quiz-question-text">מהו המכנה המשותף לשלושת מקרי "לפנים משורת הדין" (רבי ישמעאל, רבי חיה, אביו של שמואל)?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שלושתם היו תנאים מארץ ישראל שחיו באותה תקופה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שלושתם כפו את התנהגותם על אחרים באמצעות בית הדין</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שלושתם התנדבו, הפסידו כסף, היו בדרגה גבוהה, וויתרו על פטור ייחודי שהיה להם</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>שלושתם היו עניים שוויתרו על זכויותיהם לטובת עשירים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb20">המכנה המשותף: כולם התנדבו (וולונטרי), כולם הפסידו כסף, כולם אנשים בדרגה גבוהה, וכולם ויתרו על פטור ייחודי שעמד להם מהדין.</div>
+        </div>
+
+        <!-- Q21 --><div class="quiz-question" id="q21" data-correct="ב">
+            <div class="quiz-question-number">שאלה 21</div>
+            <div class="quiz-question-text">האם ניתן לכפות על אדם לנהוג "לפנים משורת הדין"?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כן, לפי כל הפוסקים — בית הדין רשאי לכפות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מחלוקת: חכמי ספרד סבורים שלא ניתן לכפות, חכמי אשכנז סבורים שלפעמים ניתן</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>לא, לפי כל הפוסקים — לפנים משורת הדין זו לעולם התנדבות בלבד</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>כן, אבל רק כאשר מדובר בעשיר מול עני</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb21">מחלוקת: חכמי ספרד — אי אפשר לכפות (לפנים משורת הדין זו דרגה גבוהה שנתונה לאדם להחליט). חכמי אשכנז — לפעמים ניתן לכפות, בדרגות שונות של לחץ.</div>
+        </div>
+
+        <!-- Q22 --><div class="quiz-question" id="q22" data-correct="ד">
+            <div class="quiz-question-number">שאלה 22</div>
+            <div class="quiz-question-text">מהו ייאוש בהקשר של השבת אבידה?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>החלטת בית הדין שאין טעם להמשיך בתביעה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ויתור של הנושה על חוב שאינו ניתן לגבייה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הסכמה פורמלית של הבעלים להעביר את החפץ למוצא</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ויתור הבעלים על החפץ כי יודעים שלא יצליחו להוכיח שהוא שלהם — לאחריו המוצא רשאי לקחת</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb22">ייאוש = הבעלים ויתרו על החפץ. חפץ בלי סימן — ייאוש מיד. חפץ עם סימנים — עקרונית, אחרי שנה ההנחה שהתייאשו.</div>
+        </div>
+
+        <!-- Q23 --><div class="quiz-question" id="q23" data-correct="ג">
+            <div class="quiz-question-number">שאלה 23</div>
+            <div class="quiz-question-text">במשפט העברי, מזיק שגרם נזק עקיף (גרמא):</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חייב בפיצוי מלא, כמו במשפט הישראלי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חייב בפיצוי חלקי — מחצית מהנזק</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>פטור בדיני אדם, אך חייב בדיני שמיים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חייב רק אם פעל בכוונה תחילה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb23">במשפט העברי — נזק ישיר בלבד מחייב. נזק עקיף (גרמא) = פטור בדיני אדם, אך חייב בדיני שמיים. לעומת המשפט הישראלי שם קשר סיבתי עקיף מספיק.</div>
+        </div>
+
+        <!-- Q24 --><div class="quiz-question" id="q24" data-correct="א">
+            <div class="quiz-question-number">שאלה 24</div>
+            <div class="quiz-question-text">לפי המאירי, מי שחייב בדיני שמיים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>פסול לעדות — כמו גזלן, עד שישלם</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בית הדין כופה אותו לשלם</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>עובר עבירה פלילית ונענש במאסר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חייב להביא קרבן לכפרה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb24">המאירי (מחכמי פרובנס, המאה ה-12): "כל שנאמר עליו חייב בדיני שמיים — פסול הוא לעדות, עד שישיב." לא סומכים עליו ולא מקבלים עדותו.</div>
+        </div>
+
+        <!-- Q25 --><div class="quiz-question" id="q25" data-correct="ב">
+            <div class="quiz-question-number">שאלה 25</div>
+            <div class="quiz-question-text">הראב"ן (רבי אליעזר בן נתן) סבר שכאשר אדם חייב בדיני שמיים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>בית הדין כופה אותו לשלם מיד</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בית הדין מודיע לו באופן רשמי שהוא חייב בדיני שמיים — כדי שייתן לליבו וישלם מרצונו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הניזוק רשאי לעשות דין עצמי ולגבות את הפיצוי בכוח</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>בית הדין פוסק כי החיוב עובר ליורשיו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb25">הראב"ן: בית הדין מודיע — "אין אנו כופין אותך, אבל צריך אתה לצאת ידי שמיים" — כדי שייתן לליבו וירצה את חברו.</div>
+        </div>
+
+        <!-- Q26 --><div class="quiz-question" id="q26" data-correct="ד">
+            <div class="quiz-question-number">שאלה 26</div>
+            <div class="quiz-question-text">אשר גולק, מחברת המשפט העברית, כתב ב"יסודי המשפט העברי" כי "פטור בדיני אדם וחייב בדיני שמיים" הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חיוב משפטי מלא הניתן לאכיפה בכל בית דין</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>עיקרון פיקטיבי שאין לו משמעות מעשית</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>סנקציה עונשית שבית הדין מפעיל רק במקרים חמורים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חובה מוסרית או דתית בלבד — "ידי בית הדין כבולות לחלוטין"</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb26">גולק: "חיוב זה קיים רק כחובה מוסרית או דתית, המוטלת על החייב... ידי בית הדין כבולות לחלוטין." אין כפייה, רק מצפון.</div>
+        </div>
+
+        <!-- Q27 --><div class="quiz-question" id="q27" data-correct="ג">
+            <div class="quiz-question-number">שאלה 27</div>
+            <div class="quiz-question-text">"רוח חכמים נוחה הימנו" נאמר, בין היתר, על:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מי שנותן צדקה מעבר לחומש (חמישית) מהכנסתו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מי שמוחל על חוב לגר שנפטר</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מי שמחזיר חוב בשנת שמיטה, למרות שהחוב נשמט</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מי שמבקר חולים בכל יום</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb27">המשנה (שביעית): "המחזיר חוב בשביעית — רוח חכמים נוחה הימנו." פורמלית לא חייב (החוב נשמט), אבל ראוי להחזיר.</div>
+        </div>
+
+        <!-- Q28 --><div class="quiz-question" id="q28" data-correct="א">
+            <div class="quiz-question-number">שאלה 28</div>
+            <div class="quiz-question-text">"גר שנתגייר כקטן שנולד דמי" — מה המשמעות ההלכתית?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מתגייר נחשב כאילו נולד מחדש — אין לו קרובי משפחה הלכתיים, ובניו שהתגיירו אינם יורשיו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מתגייר חייב ללמוד הלכה מהתחלה כמו ילד קטן</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מתגייר פטור ממצוות עד שילמד את כולן</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מתגייר זכאי לירושה מכל יהודי שאין לו בנים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb28">גר שנתגייר = כקטן שנולד. הלכתית אין לו קרובי משפחה. לכן בניו שהתגיירו אינם יורשיו, ומי שלווה ממנו אינו חייב להחזיר לבנים — אך "רוח חכמים נוחה" ממי שמחזיר.</div>
+        </div>
+
+        <!-- Q29 --><div class="quiz-question" id="q29" data-correct="ב">
+            <div class="quiz-question-number">שאלה 29</div>
+            <div class="quiz-question-text">סמנו את המשפט הנכון: מעשה קניין (משיכה) הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הסכמה בעל פה בין שני צדדים — מספיקה ליצירת חיוב מלא</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>פעולה פיזית נדרשת להשלמת קנייה — בלעדיה אין חיוב פורמלי, אבל "רוח חכמים נוחה" ממי שמקיים דברו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מסמך כתוב שנחתם בפני שני עדים — בלעדיו אין תוקף</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>העברת כסף מהקונה למוכר — ורק היא יוצרת את החיוב</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb29">משיכה = פעולה פיזית (משיכת חפץ) להשלמת קנייה. אמרת שתקנה אבל לא משכת? פורמלית פטור. אבל "כל המקיים דברו — רוח חכמים נוחה הימנו."</div>
+        </div>
+
+        <!-- Q30 --><div class="quiz-question" id="q30" data-correct="ד">
+            <div class="quiz-question-number">שאלה 30</div>
+            <div class="quiz-question-text">"הכותב נכסיו לאחרים והניח את בניו — מה שעשה עשוי, אבל אין רוח חכמים נוחה הימנו." מה הסיוג שהוסיף רבן שמעון בן גמליאל?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אם הבנים לא ידעו על הצוואה — היא בטלה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>אם הבנים קטינים — חייבים להשאיר להם לפחות מחצית</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>אם הנכסים הועברו לצדקה — רוח חכמים נוחה תמיד</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אם הבנים לא היו נוהגים כשורה — יש הצדקה להדרתם מהירושה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb30">רבן שמעון בן גמליאל: אם "לא היו בניו נוהגין כשורה" — יש סיבה מוצדקת להדיר אותם, ואז הדבר מותר ללא סייג מוסרי.</div>
+        </div>
+
+        <button class="quiz-btn" id="submit-btn" onclick="submitQuiz()">בדוק תשובות</button>
+
+        <div class="quiz-score" id="score-section">
+            <h3>תוצאה</h3>
+            <div class="score-number" id="score-number">0 / 30</div>
+            <div class="score-label" id="score-label"></div>
+            <div class="score-bar"><div class="score-fill" id="score-fill"></div></div>
+            <button class="quiz-btn reset-btn" onclick="resetQuiz()">נסו שוב</button>
+        </div>
+
+    </main>
+</div>
+
+<script src="nav.js"></script>
+<script>
+function selectOption(el) {
+    var q = el.closest('.quiz-question');
+    if (q.classList.contains('answered-correct') || q.classList.contains('answered-wrong')) return;
+    q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected'); });
+    el.classList.add('selected');
+    var total = document.querySelectorAll('.quiz-question').length;
+    var answered = document.querySelectorAll('.quiz-option.selected').length;
+    document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+    document.getElementById('progress-text').textContent = answered + ' / ' + total;
+}
+function submitQuiz() {
+    var qs = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    qs.forEach(function(q) {
+        var correct = q.getAttribute('data-correct');
+        var sel = q.querySelector('.quiz-option.selected');
+        var fb = q.querySelector('.quiz-feedback');
+        q.querySelectorAll('.quiz-option').forEach(function(o) {
+            o.classList.add('disabled');
+            if (o.getAttribute('data-value') === correct) o.classList.add('correct');
+        });
+        if (sel && sel.getAttribute('data-value') === correct) {
+            score++;
+            q.classList.add('answered-correct');
+            if (fb) fb.classList.add('correct', 'show');
+        } else {
+            if (sel) sel.classList.add('wrong');
+            q.classList.add('answered-wrong');
+            if (fb) fb.classList.add('wrong', 'show');
+        }
+    });
+    document.getElementById('submit-btn').style.display = 'none';
+    var ss = document.getElementById('score-section');
+    ss.classList.add('show');
+    document.getElementById('score-number').textContent = score + ' / ' + qs.length;
+    var pct = Math.round(score / qs.length * 100);
+    document.getElementById('score-label').textContent = pct + '%' + (pct >= 85 ? ' — מצוין!' : pct >= 70 ? ' — טוב מאוד!' : pct >= 55 ? ' — לא רע, כדאי לחזור על החומר' : ' — מומלץ לחזור על החומר');
+    setTimeout(function() { document.getElementById('score-fill').style.width = pct + '%'; }, 100);
+    ss.scrollIntoView({ behavior: 'smooth' });
+}
+function resetQuiz() {
+    document.querySelectorAll('.quiz-question').forEach(function(q) {
+        q.classList.remove('answered-correct', 'answered-wrong');
+        q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected', 'correct', 'wrong', 'disabled'); });
+        var fb = q.querySelector('.quiz-feedback');
+        if (fb) fb.classList.remove('show', 'correct', 'wrong');
+    });
+    document.getElementById('score-section').classList.remove('show');
+    document.getElementById('submit-btn').style.display = '';
+    document.getElementById('score-fill').style.width = '0%';
+    document.getElementById('progress-fill').style.width = '0%';
+    document.getElementById('progress-text').textContent = '0 / ' + document.querySelectorAll('.quiz-question').length;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

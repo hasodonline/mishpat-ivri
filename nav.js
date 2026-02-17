@@ -36,6 +36,11 @@ const CHAPTERS = [
     // יח"מ 15: משפט עברי ומשפט ישראלי — לפני שיעור 12
     { type: 'unit', id: 'u15', file: 'unit15.html', title: 'יח"מ 15 — משפט עברי ומשפט ישראלי' },
     { id: '12', file: 'chapter12.html', title: 'שיעור 12 — הכרעת מחלוקות וסיכום' },
+    // מבחנים
+    { type: 'exam', id: 'e01', file: 'exam01.html', title: 'מבחן 1 — מבוא ומקורות' },
+    { type: 'exam', id: 'e02', file: 'exam02.html', title: 'מבחן 2 — מהרמב"ם אל פדיון שבויים' },
+    { type: 'exam', id: 'e03', file: 'exam03.html', title: 'מבחן 3 — פורמליזם ודיני יושר' },
+    { type: 'exam', id: 'e04', file: 'exam04.html', title: 'מבחן 4 — סמכות חכמים ומחלוקות' },
 ];
 
 function toggleSidebar() {
@@ -55,7 +60,7 @@ function buildSidebar() {
 
     CHAPTERS.forEach(function(ch) {
         var isActive = (ch.id || '') === currentChapter;
-        var cls = ch.type === 'unit' ? 'nav-unit' : 'nav-chapter';
+        var cls = ch.type === 'unit' ? 'nav-unit' : ch.type === 'exam' ? 'nav-exam' : 'nav-chapter';
         html += '<a href="' + ch.file + '" class="' + cls + (isActive ? ' active' : '') + '">' + ch.title + '</a>\n';
         if (isActive && sectionLinks) {
             html += sectionLinks + '\n';

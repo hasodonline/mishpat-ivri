@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבחן 2 — מהרמב"ם אל פדיון שבויים | חוברת לימוד</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-chapter="e02">
+
+<button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-container">
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1>מבוא למשפט עברי</h1>
+            <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
+        </div>
+        <div class="sidebar-nav">
+            <a href="#intro" class="nav-section">הוראות</a>
+            <a href="#q1" class="nav-section">שאלות 1–6</a>
+            <a href="#q7" class="nav-section">שאלות 7–12</a>
+            <a href="#q13" class="nav-section">שאלות 13–18</a>
+            <a href="#q19" class="nav-section">שאלות 19–24</a>
+            <a href="#q25" class="nav-section">שאלות 25–30</a>
+            <a href="#score-section" class="nav-section">תוצאה</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="chapter-header">
+            <div class="chapter-number">מבחן 2</div>
+            <h2>מהרמב"ם אל פדיון שבויים</h2>
+            <div class="chapter-meta">שיעורים 4–6 • 30 שאלות אמריקאיות</div>
+        </div>
+
+        <div class="quiz-intro" id="intro">
+            <h4>הוראות</h4>
+            <p>בחרו את התשובה הנכונה מבין ארבע האפשרויות. לאחר סיום, לחצו על "בדוק תשובות".</p>
+            <p>המבחן מכסה את שיעורים 4–6: מהרמב"ם אל השולחן ערוך, פדיון שבויים, שבויי מלחמה ופורמליזם.</p>
+        </div>
+
+        <div class="quiz-progress">
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="progress-fill"></div></div>
+            <div class="quiz-progress-text" id="progress-text">0 / 30</div>
+        </div>
+
+        <!-- Q1 --><div class="quiz-question" id="q1" data-correct="ב">
+            <div class="quiz-question-number">שאלה 1</div>
+            <div class="quiz-question-text">הרא"ש כתב על שיטת הרמב"ם:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>"סבר לתקן ולא תיקן" — נפגעה עצמאות הדיין</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>"כתב ספרו כמתנבא מפי הגבורה — בלא טעם ובלא ראייה" — מי שפוסק על פיו בלי להכיר מקורות ייכשל</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>"אין הלכה כמותו" — פסק בניגוד לתלמוד הבבלי</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>"ספרו מאיר עיניים" — שיבח את בהירותו אך ביקר את הקיצור</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb1">הרא"ש מזהיר: מי שפוסק לפי הרמב"ם בלי להכיר מקורות — ייכשל. "סבר לתקן ולא תיקן" = ביקורת הראב"ד, לא הרא"ש.</div>
+        </div>
+
+        <!-- Q2 --><div class="quiz-question" id="q2" data-correct="ד">
+            <div class="quiz-question-number">שאלה 2</div>
+            <div class="quiz-question-text">"נושאי כלים" הם:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חכמים שנשאו את ארון הברית</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שלוחי בית הדין שהוציאו לפועל פסקי דין</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>סופרים שהעתיקו כתבי יד</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פרשנים שניסו לשחזר את המקורות התלמודיים של הרמב"ם</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb2">נושאי כלים פתחו את "חדר העבודה הסגור" של הרמב"ם — שחזרו מקורות ובררו מחלוקות.</div>
+        </div>
+
+        <!-- Q3 --><div class="quiz-question" id="q3" data-correct="א">
+            <div class="quiz-question-number">שאלה 3</div>
+            <div class="quiz-question-text">ארבעת חלקי הטור הם:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אורח חיים, יורה דעה, אבן העזר, חושן משפט</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בראשית, שמות, ויקרא, במדבר</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>משנה תורה, ספר המצוות, מורה נבוכים, איגרות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>זרעים, מועד, נשים, נזיקין</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb3">ארבעת חלקי הטור הם הבסיס גם לשולחן ערוך, בית יוסף, דרכי משה והמפה.</div>
+        </div>
+
+        <!-- Q4 --><div class="quiz-question" id="q4" data-correct="ג">
+            <div class="quiz-question-number">שאלה 4</div>
+            <div class="quiz-question-text">שיטת ההכרעה של רבי יוסף קארו היא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הלכה כאחרונים — לפי הפוסק המאוחר ביותר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הכרעה לפי הפוסק הגדול בכל דור</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הכרעה לפי שלושת עמודי ההוראה (רמב"ם, רי"ף, רא"ש) — הרוב מכריע</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הכרעה לפי הירושלמי כשחולק על הבבלי</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb4">ר' יוסף קארו = שיטה מתמטית (רוב שלושת עמודי ההוראה). הלכה כאחרונים = הרמ"א.</div>
+        </div>
+
+        <!-- Q5 --><div class="quiz-question" id="q5" data-correct="ב">
+            <div class="quiz-question-number">שאלה 5</div>
+            <div class="quiz-question-text">הרמ"א (רבי משה איסרליש):</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כתב את השולחן ערוך עבור קהילות ספרד</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>כתב "דרכי משה" ו"המפה" כהשלמה אשכנזית לחיבורי ר' יוסף קארו, ופסק לפי "הלכה כאחרונים"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>היה תלמיד ר' יוסף קארו בצפת</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>כתב "דרכי משה" כפירוש על הרמב"ם</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb5">הרמ"א מאשכנז (פולין) — "דרכי משה" (הלכות) + "המפה" (פסקים) = השלמה אשכנזית לספרי ר' יוסף קארו.</div>
+        </div>
+
+        <!-- Q6 --><div class="quiz-question" id="q6" data-correct="ד">
+            <div class="quiz-question-number">שאלה 6</div>
+            <div class="quiz-question-text">טענת "קים לי":</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>טענת תביעה — התובע טוען שמגיע לו פיצוי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>טענת בית הדין — שיש לו סמכות לדון</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>טענת ערעור — שהדין שגוי</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>טענת הגנה של נתבע — שלפי דעה הלכתית מסוימת אינו חייב, ולכן מכוח "המוציא מחברו עליו הראיה" — פטור</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb6">ככל שיש יותר מחלוקות הלכתיות — יותר נתבעים טוענים "קים לי". זה המניע לכתיבת הטור.</div>
+        </div>
+
+        <!-- Q7 --><div class="quiz-question" id="q7" data-correct="א">
+            <div class="quiz-question-number">שאלה 7</div>
+            <div class="quiz-question-text">פדיון שבויים מוגדר במקורות כ:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>"מצווה רבה" — אין מצווה גדולה כפדיון שבויים; השבי קשה מכל גורל כי "כולם ישנם בו"</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מצווה חשובה הנדחית מפני תלמוד תורה ושבת</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מצווה שחלה רק על קרובי משפחה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חובה מדרבנן בלבד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb7">בתלמוד (בבא בתרא) פדיון שבויים = "מצווה רבה". השבי כולל מוות, חרב ורעב — קשה מכולם.</div>
+        </div>
+
+        <!-- Q8 --><div class="quiz-question" id="q8" data-correct="ג">
+            <div class="quiz-question-number">שאלה 8</div>
+            <div class="quiz-question-text">המשנה במסכת גיטין ד:ו קובעת:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אין פודין שבויים תלמידי חכמים ואין פודין נשים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>אין פודין שבויים בשבת ואין פודין בכסף צדקה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>אין פודין את השבויים יותר על כדי דמיהן, ואין מבריחין את השבויים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>אין פודין שבויים מהגויים ואין פודין תמורת שבויים אחרים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb8">שתי תקנות: (1) לא לשלם יותר משווי השוק; (2) לא לעשות מבצעי חילוץ — "מפני תיקון העולם".</div>
+        </div>
+
+        <!-- Q9 --><div class="quiz-question" id="q9" data-correct="ב">
+            <div class="quiz-question-number">שאלה 9</div>
+            <div class="quiz-question-text">לגבי הטעם של "אין פודין יותר על כדי דמיהן", רוב הפוסקים מכריעים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הטעם כלכלי ("דוחקא דציבורא") — העומס הכספי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הטעם ביטחוני ("דלא ליגרבו ולייתו טפי") — שלא ייצרו תמריץ לחטיפות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הטעם עונשי — השבוי חטא בכך שלא נזהר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הטעם דתי — אין לבזבז כספי צדקה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb9">הטור כותב: "אפילו אם קרובים רוצים לפדותו ביותר — אין מניחים" — טעם ביטחוני ברור.</div>
+        </div>
+
+        <!-- Q10 --><div class="quiz-question" id="q10" data-correct="ד">
+            <div class="quiz-question-number">שאלה 10</div>
+            <div class="quiz-question-text">המהר"ם מרוטנבורג:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שוחרר לאחר שקהילתו שילמה פדיון</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>נמלט מהכלא ועבר לא"י</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שוחרר ללא תשלום</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>סירב שיפדו אותו, ישב בכלא 7 שנים ומת בו; גופתו נפדתה 7 שנים לאחר מכן ע"י אלכסנדר וימפן</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb10">המהר"ם חשש שפדיונו ייצור תמריץ לחטיפת חכמים. תלמידו הרא"ש ניסה לגייס כסף אך הוא סירב.</div>
+        </div>
+
+        <!-- Q11 --><div class="quiz-question" id="q11" data-correct="א">
+            <div class="quiz-question-number">שאלה 11</div>
+            <div class="quiz-question-text">חמישה חריגים לתקנת "אין פודין יותר מכדי דמיהן" כוללים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>סכנת נפשות ממשית, תלמיד חכם, העדר תמריץ עתידי, פדיון עצמי, ופדיון אשתו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ילדים, נשים, זקנים, חולים ותלמידי חכמים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שעת מלחמה, שעת שמד, שעת גזרה, פדיון עצמי ופדיון ילדיו</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>כהן גדול, מלך, נביא, חכם בית הדין הגדול ואדם עשיר</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb11">חמישה חריגים: (1) סכנת נפשות; (2) תלמיד חכם; (3) אין תמריץ עתידי; (4) פדיון עצמי; (5) פדיון אשתו.</div>
+        </div>
+
+        <!-- Q12 --><div class="quiz-question" id="q12" data-correct="ג">
+            <div class="quiz-question-number">שאלה 12</div>
+            <div class="quiz-question-text">הרב שאול ישראלי טען כי פדיון חיילים ע"י המדינה:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אסור בכל מקרה כי יש בו סיוע לאויב</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מותר ללא הגבלה כי חיילים = תלמידי חכמים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>דומה לפדיון עצמי — המדינה נתנה לחייל "צ'ק פתוח" בגיוסו, כמו בעל לאשתו דרך הכתובה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מותר רק אם מתקיים משאל עם</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb12">הרב ישראלי: "חוזה מכללא" — המדינה התחייבה בגיוס. לכן פדיון חייל = פדיון עצמי, "בגבולות סבירים".</div>
+        </div>
+
+        <!-- Q13 --><div class="quiz-question" id="q13" data-correct="ב">
+            <div class="quiz-question-number">שאלה 13</div>
+            <div class="quiz-question-text">בנוגע לעמדת בג"ץ בעסקאות חילופי שבויים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>בג"ץ קבע שעסקאות כאלה מנוגדות לחוק</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בג"ץ מסרב להתערב — עסקאות חילופים הן החלטות מדיניות-ביטחוניות בליבת סמכות הממשלה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>בג"ץ קבע יחס מרבי של 1:100</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>בג"ץ חייב לפדות כל שבוי ללא הגבלה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb13">"קוצר ידו של המשפט" — עסקאות חילופים הן בליבת סמכות הממשלה.</div>
+        </div>
+
+        <!-- Q14 --><div class="quiz-question" id="q14" data-correct="ד">
+            <div class="quiz-question-number">שאלה 14</div>
+            <div class="quiz-question-text">לוי בן דרגה:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>היה תנא גדול שפסק בניגוד לדעת הרוב</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>היה מגדולי הפוסקים בתקופת הגאונים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>היה הסוחר שמכר את המהר"ם לקיסר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פדה את בתו ב-13,000 דינרי זהב; אביי דוחה: "מי אמר לנו שברצון חכמים עשה?"</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb14">לוי בן דרגה — דמות אלמונית, מופע יחיד בתלמוד. אינו ראיה לגיטימית לפדיון מופרז.</div>
+        </div>
+
+        <!-- Q15 --><div class="quiz-question" id="q15" data-correct="א">
+            <div class="quiz-question-number">שאלה 15</div>
+            <div class="quiz-question-text">רבי יהושע בן חנניה פדה נער בפדיון מופרז — הנער הפך ל:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>רבי ישמעאל בן אלישע — מגדולי התנאים, צאצא כהנים, מפתח מדרשי הלכה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבי עקיבא — שהפך מרועה צאן לגדול התנאים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הלל הזקן — שהפך לנשיא הסנהדרין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>רבן גמליאל — שהפך לנשיא הסנהדרין</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb15">הנער היה רבי ישמעאל בן אלישע — ר' יהושע זיהה אותו בדיאלוג מישעיהו מ"ב, כ"ד.</div>
+        </div>
+
+        <!-- Q16 --><div class="quiz-question" id="q16" data-correct="ג">
+            <div class="quiz-question-number">שאלה 16</div>
+            <div class="quiz-question-text">המחלוקת בין חכמים לרבן שמעון בן גמליאל (גיטין) היא על:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>סכום הפדיון — האם לשלם כדי דמיו או מעבר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>האם נשים חייבות בפדיון שבויים או לא</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>טעם "אין מבריחין" — חכמים: חשש לשבויים עתידיים; רשב"ג: חשש לשבויים הנוכחיים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>האם פדיון שבויים דוחה שבת או לא</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb16">חכמים: "מפני תיקון העולם" — שבויים עתידיים; רשב"ג: "מפני תקנת השבויים" — הנוכחיים.</div>
+        </div>
+
+        <!-- Q17 --><div class="quiz-question" id="q17" data-correct="ב">
+            <div class="quiz-question-number">שאלה 17</div>
+            <div class="quiz-question-text">הרשב"א (רבי שלמה בן אדרת) פסק לגבי תלמיד חכם בשבי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אין היתר — התקנה חלה על כולם ללא הבחנה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>"אין לנו תמורתו" — פודים עד עשרה בדמיו</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>תלמיד חכם פטור מפדיון כי "התורה מגינה עליו"</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פודים אותו רק בכסף ולא בחילופי שבויים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb17">הרשב"א: תלמיד חכם — "אין לנו תמורתו" — עד עשרה בדמיו. הרמב"ן: "אין לנו קיצבה" (ללא הגבלה).</div>
+        </div>
+
+        <!-- Q18 --><div class="quiz-question" id="q18" data-correct="א">
+            <div class="quiz-question-number">שאלה 18</div>
+            <div class="quiz-question-text">הרב יעקב קמינצקי התנגד לפדיון הרב הוטנר (1970) בנימוק:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>בשעת מלחמה, פדיון = סיוע לאויב, ולכן דיני פדיון שבויים אינם חלים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הרב הוטנר אינו נחשב תלמיד חכם</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הכסף שנאסף לא הספיק</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>רק המדינה ולא הקהילה רשאית לפדות</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb18">חטיפת ה-PFLP בספטמבר 1970. הרב קמינצקי: בשעת מלחמה — פדיון = סיוע לאויב.</div>
+        </div>
+
+        <!-- Q19 --><div class="quiz-question" id="q19" data-correct="ד">
+            <div class="quiz-question-number">שאלה 19</div>
+            <div class="quiz-question-text">ועדת וינוגרד (2007) קבעה בנוגע לפדיון שבויים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>יש לפדות כל שבוי בכל מחיר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>יש להפסיק עסקאות חילופים לחלוטין</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>ההלכה היהודית אינה רלוונטית לנושא</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>"זו מורשת עשירה מאוד, וניתן למצוא בה תימוכין לעמדות כמעט מנוגדות" — נגד "עסקאות מטורפות"</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb19">ועדת וינוגרד הוקמה בעקבות מלחמת לבנון השנייה. פרק "חטיפות — אתגר אסטרטגי".</div>
+        </div>
+
+        <!-- Q20 --><div class="quiz-question" id="q20" data-correct="ג">
+            <div class="quiz-question-number">שאלה 20</div>
+            <div class="quiz-question-text">"ריס" (ריסין) הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מרחק של כקילומטר</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מרחק של 50 אמה (כ-25 מטר)</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מרחק של כ-150 מטר — שבו חלה חובת ההשבה/סיוע, נגזר מ"ראייה שיש בה פגיעה"</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מרחק של מיל — כמרחק ההליכה מבית הכנסת</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb20">ריס = 1/7.5 במיל = כ-150 מטר. מיזוג "כי תפגע" (קירבה) + "כי תראה" (ראייה) = "ראייה שיש בה פגיעה".</div>
+        </div>
+
+        <!-- Q21 --><div class="quiz-question" id="q21" data-correct="ב">
+            <div class="quiz-question-number">שאלה 21</div>
+            <div class="quiz-question-text">חזקת השנים במשפט העברי קובעת כי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>לאחר שנה — הנכס עובר למחזיק</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>לאחר שלוש שנים של החזקה ללא מחאת הבעלים — מאמינים למחזיק גם ללא מסמך</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>לאחר שבע שנים — הנכס עובר כמו שמיטה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>לאחר 25 שנים — חזקה שהבעלים ויתרו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb21">חזקת שלוש שנים — מקורה במשנה בבא בתרא פרק ג'. מדד פורמליסטי ברור.</div>
+        </div>
+
+        <!-- Q22 --><div class="quiz-question" id="q22" data-correct="א">
+            <div class="quiz-question-number">שאלה 22</div>
+            <div class="quiz-question-text">שיטה משפטית "פורמליסטית" מאופיינת ב:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כללים חדים עם ימים, מטרים וסכומים מדויקים — ללא שיקול דעת שיפוטי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מונחים כמו "זמן סביר", "תום לב", "מידה סבירה"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שיקול דעת רחב לבית המשפט</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>גישה שנותנת עדיפות לתוצאה הצודקת על פני הכלל</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb22">פורמליזם = כללים חדים, מדדים מדויקים, ללא שיקול דעת. גמישות = "סביר", "תום לב".</div>
+        </div>
+
+        <!-- Q23 --><div class="quiz-question" id="q23" data-correct="ג">
+            <div class="quiz-question-number">שאלה 23</div>
+            <div class="quiz-question-text">מנגנון ה"צ'ק הפתוח" של הרא"ש לעניין פדיון אשתו:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הבעל חייב לשלם כל סכום שדורשים — ללא הגבלה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>האישה משלמת מכספי הנדוניה שלה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>"פדיוניה" בכתובה = כמי שיש לה ממון = נחשב פדיון עצמי שלה, ולכן התקנה אינה חלה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>בית הדין משלם מקופת הצדקה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb23">הרא"ש: "פדיוניה" בכתובה = צ'ק פתוח. האישה כמי שיש לה ממון = פדיון עצמי.</div>
+        </div>
+
+        <!-- Q24 --><div class="quiz-question" id="q24" data-correct="ד">
+            <div class="quiz-question-number">שאלה 24</div>
+            <div class="quiz-question-text">רבי יוסף קארו כתב שני ספרים משלימים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>משנה תורה (הלכות) + ספר המצוות (פסקים)</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>דרכי משה (הלכות) + המפה (פסקים)</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הטור (הלכות) + ספר ההלכות (פסקים)</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>בית יוסף (הלכות — מקורות מורחבים על הטור) + שולחן ערוך (פסקים — "שורות תחתונות")</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb24">"בוא לבית יוסף, הכל כתוב שם" — שולחן ערוך = שורות תחתונות; בית יוסף = חדר עבודה פתוח.</div>
+        </div>
+
+        <!-- Q25 --><div class="quiz-question" id="q25" data-correct="ב">
+            <div class="quiz-question-number">שאלה 25</div>
+            <div class="quiz-question-text">סמנו את המשפט הלא נכון:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הטור בנוי מארבעה חלקים: אורח חיים, יורה דעה, אבן העזר, חושן משפט</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הרמ"א כתב את השולחן ערוך והבית יוסף</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>גם הרמ"א וגם ר' יוסף קארו כתבו ספר הלכות וספר פסקים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הרמ"א מפולין וקארו מספרד/צפת</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb25">הרמ"א לא כתב את השולחן ערוך — זה של ר' יוסף קארו. הרמ"א כתב את "המפה" ו"דרכי משה".</div>
+        </div>
+
+        <!-- Q26 --><div class="quiz-question" id="q26" data-correct="א">
+            <div class="quiz-question-number">שאלה 26</div>
+            <div class="quiz-question-text">"מהי ביניהו" (מה ההבדל ביניהם) הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שיטה אמוראית — מציאת מקרה מבחן שמבחין בין שיטות/טעמים שנראים דומים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שיטה תנאית — השוואה בין שני פסוקים סותרים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>כלל הלכתי שקובע שתמיד הולכים לפי הדעה המחמירה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ברכה שאומרים לפני לימוד תורה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb26">"מהי ביניהו" = מציאת מקרה קצה שבו שני הטעמים מובילים לתוצאות שונות — כלי אנליטי מרכזי בתלמוד.</div>
+        </div>
+
+        <!-- Q27 --><div class="quiz-question" id="q27" data-correct="ג">
+            <div class="quiz-question-number">שאלה 27</div>
+            <div class="quiz-question-text">הכלל "בריא ושמא — בריא עדיף" משמעו:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אדם בריא פטור ממצוות יותר מחולה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בריא = מי שלמד יותר; שמא = מי שלמד פחות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>ודאי (בריא) גובר על ספק (שמא) — למשל: סכנת נפשות ודאית מצדיקה פדיון מופרז</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הלכה כרופא הבריאות ולא כרופא המום</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb27">"בריא" = ודאי; "שמא" = ספק. כשהסכנה ודאית — היא גוברת על החשש הספקולטיבי של "דלא ליגרבו".</div>
+        </div>
+
+        <!-- Q28 --><div class="quiz-question" id="q28" data-correct="ד">
+            <div class="quiz-question-number">שאלה 28</div>
+            <div class="quiz-question-text">למה נושא פדיון שבויים מופיע דווקא במסכת גיטין?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כי גט = תעודת זהות בזמן חז"ל</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>כי שחרור שבוי מצריך הסכמת אשתו (גט)</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>כי הנושא נלמד בתקופה שבה למדו מסכת גיטין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>כי יש "גיטי עבדים" (שטרי שחרור) — כמו גט אישה, יש גם גט לשחרור עבד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb28">"גט" = שטר. כמו שיש גט גירושין, יש גם גט שחרור עבד — ובהקשר הזה מופיע נושא השבויים.</div>
+        </div>
+
+        <!-- Q29 --><div class="quiz-question" id="q29" data-correct="ג">
+            <div class="quiz-question-number">שאלה 29</div>
+            <div class="quiz-question-text">פדיון עצמי כחריג לתקנה מבוסס על:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>דין רודף — חובה להגן על עצמך</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הפסוק "לא תעמוד על דם רעך"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>"עור בעד עור, וכל אשר לאיש ייתן בעד נפשו" (איוב ב, ד)</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>"ואהבת לרעך כמוך" — אך קודם כל לעצמך</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb29">תוספות כתובות: הבסיס לפדיון עצמי הוא הפסוק מאיוב — "כל אשר לאיש ייתן בעד נפשו".</div>
+        </div>
+
+        <!-- Q30 --><div class="quiz-question" id="q30" data-correct="א">
+            <div class="quiz-question-number">שאלה 30</div>
+            <div class="quiz-question-text">סמנו את המשפט הנכון לגבי הטור (רבי יעקב בן אשר):</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>בנו של הרא"ש; כתב ספר שהוא "דרך ביניים" — מפנה למקורות אך גם מסכם; ארבעה חלקים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>תלמידו של הרמב"ם; המשיך את שיטת "חדר העבודה הסגור"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>פסק תמיד כשלושת עמודי ההוראה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חי בצפת במאה ה-16 והכיר את רבי יוסף קארו</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb30">הטור — בנו של הרא"ש, מאה 14. דרך ביניים: מפנה למקורות אך לא מפורט כמו ספרי הלכות.</div>
+        </div>
+
+        <button class="quiz-btn submit-btn" id="submit-btn" onclick="submitQuiz()">בדוק תשובות</button>
+
+        <div class="quiz-score" id="score-section">
+            <h3>תוצאה</h3>
+            <div class="score-number" id="score-number">0 / 30</div>
+            <div class="score-label" id="score-label"></div>
+            <div class="score-bar"><div class="score-fill" id="score-fill"></div></div>
+            <button class="quiz-btn reset-btn" onclick="resetQuiz()">נסו שוב</button>
+        </div>
+
+    </main>
+</div>
+
+<script src="nav.js"></script>
+<script>
+function selectOption(el) {
+    var q = el.closest('.quiz-question');
+    if (q.classList.contains('answered-correct') || q.classList.contains('answered-wrong')) return;
+    q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected'); });
+    el.classList.add('selected');
+    var total = document.querySelectorAll('.quiz-question').length;
+    var answered = document.querySelectorAll('.quiz-option.selected').length;
+    document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+    document.getElementById('progress-text').textContent = answered + ' / ' + total;
+}
+function submitQuiz() {
+    var qs = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    qs.forEach(function(q) {
+        var correct = q.getAttribute('data-correct');
+        var sel = q.querySelector('.quiz-option.selected');
+        var fb = q.querySelector('.quiz-feedback');
+        q.querySelectorAll('.quiz-option').forEach(function(o) {
+            o.classList.add('disabled');
+            if (o.getAttribute('data-value') === correct) o.classList.add('correct');
+        });
+        if (sel && sel.getAttribute('data-value') === correct) {
+            score++;
+            q.classList.add('answered-correct');
+            if (fb) fb.classList.add('correct', 'show');
+        } else {
+            if (sel) sel.classList.add('wrong');
+            q.classList.add('answered-wrong');
+            if (fb) fb.classList.add('wrong', 'show');
+        }
+    });
+    document.getElementById('submit-btn').style.display = 'none';
+    var ss = document.getElementById('score-section');
+    ss.classList.add('show');
+    document.getElementById('score-number').textContent = score + ' / ' + qs.length;
+    var pct = Math.round(score / qs.length * 100);
+    document.getElementById('score-label').textContent = pct + '%' + (pct >= 85 ? ' — מצוין!' : pct >= 70 ? ' — טוב מאוד!' : pct >= 55 ? ' — לא רע, כדאי לחזור על החומר' : ' — מומלץ לחזור על החומר');
+    setTimeout(function() { document.getElementById('score-fill').style.width = pct + '%'; }, 100);
+    ss.scrollIntoView({ behavior: 'smooth' });
+}
+function resetQuiz() {
+    document.querySelectorAll('.quiz-question').forEach(function(q) {
+        q.classList.remove('answered-correct', 'answered-wrong');
+        q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected', 'correct', 'wrong', 'disabled'); });
+        var fb = q.querySelector('.quiz-feedback');
+        if (fb) fb.classList.remove('show', 'correct', 'wrong');
+    });
+    document.getElementById('score-section').classList.remove('show');
+    document.getElementById('submit-btn').style.display = '';
+    document.getElementById('score-fill').style.width = '0%';
+    document.getElementById('progress-fill').style.width = '0%';
+    document.getElementById('progress-text').textContent = '0 / ' + document.querySelectorAll('.quiz-question').length;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

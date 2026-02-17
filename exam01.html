@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבחן 1 — מבוא ומקורות | חוברת לימוד</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-chapter="e01">
+
+<button class="menu-toggle" onclick="toggleSidebar()" aria-label="תפריט">☰</button>
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+<div class="app-container">
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1>מבוא למשפט עברי</h1>
+            <div class="subtitle">חוברת לימוד • ד"ר תילה אלון</div>
+        </div>
+        <div class="sidebar-nav">
+            <a href="#intro" class="nav-section">הוראות</a>
+            <a href="#q1" class="nav-section">שאלות 1–6</a>
+            <a href="#q7" class="nav-section">שאלות 7–12</a>
+            <a href="#q13" class="nav-section">שאלות 13–18</a>
+            <a href="#q19" class="nav-section">שאלות 19–24</a>
+            <a href="#q25" class="nav-section">שאלות 25–30</a>
+            <a href="#score-section" class="nav-section">תוצאה</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="chapter-header">
+            <div class="chapter-number">מבחן 1</div>
+            <h2>מבוא ומקורות רשומיים</h2>
+            <div class="chapter-meta">שיעורים 1–3 • 30 שאלות אמריקאיות</div>
+        </div>
+
+        <div class="quiz-intro" id="intro">
+            <h4>הוראות</h4>
+            <p>בחרו את התשובה הנכונה מבין ארבע האפשרויות. לאחר סיום, לחצו על "בדוק תשובות" לקבלת ציון ומשוב.</p>
+            <p>המבחן מכסה את שיעורים 1–3: מבוא למשפט העברי, אבני דרך במקורות הרשומיים, וממדרשי ההלכה אל הרמב"ם.</p>
+        </div>
+
+        <div class="quiz-progress">
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="progress-fill"></div></div>
+            <div class="quiz-progress-text" id="progress-text">0 / 30</div>
+        </div>
+
+        <!-- Q1 -->
+        <div class="quiz-question" id="q1" data-correct="ג">
+            <div class="quiz-question-number">שאלה 1</div>
+            <div class="quiz-question-text">סמנו את המשפט הנכון בנוגע למשפט העברי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>המשפט העברי עוסק אך ורק בדיני איסור והיתר ואינו כולל דיני ממונות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>המשפט העברי הוא שיטת משפט שנוצרה במדינת ישראל לאחר הקמתה ב-1948</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>המשפט העברי הוא שיטת המשפט של ההלכה היהודית, הכוללת בין היתר דיני ממונות, עונשין ומשפחה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>המשפט העברי חל כיום כדין מחייב בכל ערכאות בתי המשפט בישראל</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb1">המשפט העברי הוא שיטת משפט מקיפה שפותחה לאורך הדורות מתוך ההלכה היהודית.</div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="quiz-question" id="q2" data-correct="א">
+            <div class="quiz-question-number">שאלה 2</div>
+            <div class="quiz-question-text">חוק יסודות המשפט, התש"מ–1980, קובע כי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כאשר בית המשפט אינו מוצא תשובה בחקיקה, בפסיקה או באנלוגיה — יפסוק לאור עקרונות החירות, הצדק, היושר והשלום של מורשת ישראל</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>על בתי המשפט בישראל לפסוק על פי ההלכה היהודית בכל מקרה של ספק</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>חוק זה קבע כי המשפט האנגלי ימשיך לחול בישראל במקרה של חסר</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חוק זה קובע כי בכל לאקונה יש לפנות לפסיקת בתי הדין הרבניים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb2">החוק החליף את סימן 46 והפנה ל"מורשת ישראל" — עקרונות כלליים, לא הלכה ישירות.</div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="quiz-question" id="q3" data-correct="ב">
+            <div class="quiz-question-number">שאלה 3</div>
+            <div class="quiz-question-text">העיקרון "אין אדם משים עצמו רשע" במשפט העברי משמעו:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אדם אינו חייב להעיד נגד בני משפחתו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הודאת נאשם אינה קבילה כראיה יחידה להרשעה, מכיוון שבני אדם עלולים להפליל את עצמם שלא כדין</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>בית הדין מחויב לתת לכל נאשם ייצוג משפטי ללא תשלום</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>נאשם זכאי לשתוק ולא להשיב על שאלות</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb3">"אדם קרוב אצל עצמו" — לכן עדותו על עצמו אינה אמינה מספיק להרשעה.</div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="quiz-question" id="q4" data-correct="ד">
+            <div class="quiz-question-number">שאלה 4</div>
+            <div class="quiz-question-text">בפרשת עמוס ברנס (1975):</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>בית המשפט העליון ביטל את ההרשעה בשל הפעלת לחץ בחקירה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>השופט חיים כהן קבע כי הודאת הנאשם קבילה ללא סייג</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>בית המשפט קבע כי המשפט העברי אינו רלוונטי לדיני הראיות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>השופט מנחם אלון הסתמך על "אין אדם משים עצמו רשע" כמשפט משווה לחזק זהירות מהודאות</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb4">השופט אלון הדגים כיצד המשפט העברי משמש כמשפט משווה — מחזק עקרונות קיימים בדין הישראלי.</div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="quiz-question" id="q5" data-correct="א">
+            <div class="quiz-question-number">שאלה 5</div>
+            <div class="quiz-question-text">תורה שבעל פה היא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מסורת של פירושים, הלכות וכללים שהועברה בעל פה מדור לדור ולבסוף נכתבה במשנה ובתלמוד</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ספרות הפרשנות שנכתבה על ידי חכמי ימי הביניים בלבד</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שם נוסף לחמישה חומשי תורה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פסיקות בתי הדין הרבניים שלא פורסמו בכתב</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb5">תורה שבעל פה מלווה את תורה שבכתב מראשיתה ונכתבה בסוף במשנה ובתלמוד.</div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="quiz-question" id="q6" data-correct="ג">
+            <div class="quiz-question-number">שאלה 6</div>
+            <div class="quiz-question-text">שישה סדרי המשנה מסומנים בראשי התיבות:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>זנ"מ טק"ן — זרעים, נשים, מועד, טהרות, קודשים, נזיקין</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מז"ן קנ"ט — מועד, זרעים, נשים, קודשים, נזיקין, טהרות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>זמ"ן נק"ט — זרעים, מועד, נשים, נזיקין, קודשים, טהרות</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>נז"מ טנ"ק — נשים, זרעים, מועד, טהרות, נזיקין, קודשים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb6">זמ"ן נק"ט: זרעים, מועד, נשים, נזיקין, קודשים, טהרות.</div>
+        </div>
+
+        <!-- Q7 -->
+        <div class="quiz-question" id="q7" data-correct="ב">
+            <div class="quiz-question-number">שאלה 7</div>
+            <div class="quiz-question-text">מדרשי הלכה הם:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חיבורים שמסודרים לפי נושאים משפטיים, ללא קשר לסדר הפסוקים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>חיבורים שמלמדים הלכות מתוך דיוק בפסוקי התורה, בצמוד לסדר הפסוקים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>חיבורים אגדיים שעוסקים בסיפורי חז"ל בלבד</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פירושים לתלמוד שנכתבו על ידי חכמי ספרד</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb7">מדרשי הלכה לומדים הלכות מפסוקי התורה — "שיטת המדרש".</div>
+        </div>
+
+        <!-- Q8 -->
+        <div class="quiz-question" id="q8" data-correct="ד">
+            <div class="quiz-question-number">שאלה 8</div>
+            <div class="quiz-question-text">רבי יהודה הנשיא (רבי):</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חיבר את התלמוד הבבלי בשיתוף עם רב אשי</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>היה אמורא מהדור הראשון בארץ ישראל</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>חיבר את מדרש ההלכה הראשון — מכילתא דרבי ישמעאל</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ערך את המשנה — קיבץ את הלכות התנאים ועיצבן בסגנון קצר ותמציתי</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb8">רבי יהודה הנשיא ערך את המשנה בסוף תקופת התנאים (כ-200 לספירה).</div>
+        </div>
+
+        <!-- Q9 -->
+        <div class="quiz-question" id="q9" data-correct="ג">
+            <div class="quiz-question-number">שאלה 9</div>
+            <div class="quiz-question-text">ברייתות הן:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>פירושים שנכתבו על המשנה בתקופת האמוראים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>תקנות שנתקנו על ידי ראשי הגולה בבבל</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מקורות מתקופת התנאים שלא נכללו במשנה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>פסקי דין של בתי הדין בתקופת הגאונים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb9">ברייתות ("בחוץ") הן מקורות תנאיים שנשארו מחוץ למשנה. מצוטטות בתלמוד בביטוי "תנו רבנן".</div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="quiz-question" id="q10" data-correct="א">
+            <div class="quiz-question-number">שאלה 10</div>
+            <div class="quiz-question-text">שיטת המשנה ושיטת המדרש נבדלות בכך ש:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שיטת המשנה מסדרת הלכות לפי נושאים, ושיטת המדרש לפי סדר הפסוקים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שיטת המשנה עוסקת רק בדיני ממונות, ושיטת המדרש רק בדיני טהרות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שיטת המשנה נכתבה בבבל, ושיטת המדרש בארץ ישראל</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>שיטת המשנה קדמה לשיטת המדרש בכמאתיים שנה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb10">שתי שיטות מקבילות: המשנה — לפי נושאים; המדרש — צמוד לפסוקי התורה.</div>
+        </div>
+
+        <!-- Q11 -->
+        <div class="quiz-question" id="q11" data-correct="ב">
+            <div class="quiz-question-number">שאלה 11</div>
+            <div class="quiz-question-text">לאחר חתימת התלמוד, ספרות ההלכה התפצלה לשלושה ענפים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>משנה, גמרא ומדרש</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>פירושים וחידושים, שאלות ותשובות (שו"ת), וספרות הפוסקים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>תלמוד בבלי, תלמוד ירושלמי ותוספתא</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ספרי הלכות, ספרי מוסר וספרי קבלה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb11">(1) פירושים וחידושים — אקדמיה; (2) שו"ת — פסיקה; (3) ספרות הפוסקים — חקיקה.</div>
+        </div>
+
+        <!-- Q12 -->
+        <div class="quiz-question" id="q12" data-correct="ד">
+            <div class="quiz-question-number">שאלה 12</div>
+            <div class="quiz-question-text">הרי"ף (רבי יצחק אלפסי):</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חיבר את הקודקס ההלכתי הראשון — משנה תורה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>היה הראשון שחיבר פירוש שלם על המשנה בערבית</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>חיבר את ארבעת הטורים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חיבר ספר הלכות שמתמקד בסוגיות רלוונטיות להלכה, מקצר דיונים שאינם להלכה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb12">הרי"ף חיבר "ספר הלכות" — "חדר עבודה פתוח". משנה תורה = רמב"ם; הטורים = רבי יעקב בן אשר.</div>
+        </div>
+
+        <!-- Q13 -->
+        <div class="quiz-question" id="q13" data-correct="א">
+            <div class="quiz-question-number">שאלה 13</div>
+            <div class="quiz-question-text">משנה תורה של הרמב"ם:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כולל ארבעה עשר חלקים ומקיף את כל ההלכה — גם נושאים שאינם רלוונטיים בזמן הזה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מביא מחלוקות ומפנה למקורות תלמודיים לכל הלכה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>כתוב בשפה הערבית כיאה למסורת הספרדית</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מתמקד רק בדיני ממונות ומשפט</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb13">משנה תורה כולל 14 חלקים — "חדר עבודה סגור" — ללא ציון מקורות.</div>
+        </div>
+
+        <!-- Q14 -->
+        <div class="quiz-question" id="q14" data-correct="ג">
+            <div class="quiz-question-number">שאלה 14</div>
+            <div class="quiz-question-text">הביקורת המרכזית של הראב"ד על הרמב"ם היא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שהרמב"ם לא ידע ערבית ולכן טעה בתרגום מקורות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שהרמב"ם פסק תמיד כבית שמאי בניגוד למסורת</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שכתב ספר פסקים ללא ציון מקורות, דבר הפוגע בעצמאות הדיין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>שכלל נושאים פילוסופיים שאינם שייכים לספר הלכתי</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb14">הראב"ד: "סבר לתקן ולא תיקן" — סגירת "חדר העבודה" פוגעת בעצמאות הדיין.</div>
+        </div>
+
+        <!-- Q15 -->
+        <div class="quiz-question" id="q15" data-correct="ב">
+            <div class="quiz-question-number">שאלה 15</div>
+            <div class="quiz-question-text">התלמוד הבבלי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>נחתם לפני התלמוד הירושלמי והוא קצר ממנו</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מקובל כסמכותי בכל קהילות ישראל ומהווה הבסיס העיקרי לפסיקת ההלכה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>נערך על ידי רבי יהודה הנשיא בארץ ישראל</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>עוסק אך ורק בסדר נזיקין</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb15">התלמוד הבבלי סמכותי יותר מהירושלמי ומהווה הבסיס לפסיקה.</div>
+        </div>
+
+        <!-- Q16 -->
+        <div class="quiz-question" id="q16" data-correct="ד">
+            <div class="quiz-question-number">שאלה 16</div>
+            <div class="quiz-question-text">ההבדל בין "ספרי הלכות" ל"ספרי פסקים" הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>ספרי הלכות נכתבו בעברית וספרי פסקים בארמית</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ספרי הלכות עוסקים בדיני איסור והיתר בלבד וספרי פסקים בדיני ממונות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>ספרי הלכות נכתבו בתקופת הגאונים בלבד</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ספרי הלכות מציגים מקורות ומחלוקות ("חדר עבודה פתוח"), וספרי פסקים מסקנות בלבד ("חדר עבודה סגור")</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb16">רי"ף ובית יוסף = "חדר עבודה פתוח"; רמב"ם ושולחן ערוך = "חדר עבודה סגור".</div>
+        </div>
+
+        <!-- Q17 -->
+        <div class="quiz-question" id="q17" data-correct="ג">
+            <div class="quiz-question-number">שאלה 17</div>
+            <div class="quiz-question-text">חברת המשפט העברי הוקמה בשנת 1918 במטרה:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>לפרש את חוקי המנדט הבריטי לאור ההלכה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>לייצג את היישוב היהודי מול ממשלת המנדט</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>להפוך את המשפט העברי לשיטת המשפט הלאומית של המדינה העתידית</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>להקים בתי דין רבניים בירושלים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb17">חברת המשפט העברי ביקשה להחיות את המשפט העברי כשיטת משפט לאומית — חלק מחזון התחייה הלאומית.</div>
+        </div>
+
+        <!-- Q18 -->
+        <div class="quiz-question" id="q18" data-correct="ב">
+            <div class="quiz-question-number">שאלה 18</div>
+            <div class="quiz-question-text">סימן 46 לדבר המלך במועצתו (1922) קבע כי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>ההלכה היהודית תחול על כל תושבי פלסטינה/א"י</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>כשאין חוק מקומי — יש לפנות למשפט האנגלי (Common Law ו-Equity)</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>המשפט העות'מאני ימשיך לחול ללא שינוי</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>יוקמו בתי משפט נפרדים לכל עדה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb18">סימן 46 הפנה למשפט האנגלי. חוק יסודות המשפט (1980) ביטל הפניה זו והחליפה ב"מורשת ישראל".</div>
+        </div>
+
+        <!-- Q19 -->
+        <div class="quiz-question" id="q19" data-correct="א">
+            <div class="quiz-question-number">שאלה 19</div>
+            <div class="quiz-question-text">שלוש דרכי ההשפעה של המשפט העברי על הדין הישראלי הן:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>חקיקה (חוקים שנשענים על המשפט העברי), פרשנות שיפוטית, ומשפט משווה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>בתי דין רבניים, בתי משפט אזרחיים ובתי משפט צבאיים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>משנה, תלמוד ושולחן ערוך</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חוק השבות, חוק יסוד: כבוד האדם וחוק יסודות המשפט</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb19">שלוש דרכי השפעה: חקיקה ישירה (למשל חוקי מעמד אישי), פרשנות שיפוטית, ומשפט משווה.</div>
+        </div>
+
+        <!-- Q20 -->
+        <div class="quiz-question" id="q20" data-correct="ד">
+            <div class="quiz-question-number">שאלה 20</div>
+            <div class="quiz-question-text">בישראל, דיני המעמד האישי (נישואין וגירושין) של יהודים:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>נתונים לבתי המשפט לענייני משפחה בלבד</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מתנהלים לפי חוק אזרחי חילוני בלבד</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מתנהלים לפי הדין האישי, שנקבע לפי אזרחות ולא לפי דת</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>נתונים לסמכות בתי הדין הרבניים ומתנהלים על פי ההלכה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb20">דיני מעמד אישי של יהודים — נישואין וגירושין — נתונים לבתי הדין הרבניים ומתנהלים לפי ההלכה.</div>
+        </div>
+
+        <!-- Q21 -->
+        <div class="quiz-question" id="q21" data-correct="א">
+            <div class="quiz-question-number">שאלה 21</div>
+            <div class="quiz-question-text">שלוש עשרה המידות שהתורה נדרשת בהן (של רבי ישמעאל) הן:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>כללי פרשנות ללימוד הלכות מפסוקי התורה, כגון קל וחומר וגזרה שווה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שלוש עשרה מצוות עשה שחלות רק על גברים</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שלוש עשרה תקנות שתיקנו חכמי הסנהדרין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>שלוש עשרה עיקרי האמונה שקבע הרמב"ם</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb21">13 המידות הן כללי פרשנות הלכתיים — הכלים שבהם לומדים הלכות מפסוקי התורה.</div>
+        </div>
+
+        <!-- Q22 -->
+        <div class="quiz-question" id="q22" data-correct="ג">
+            <div class="quiz-question-number">שאלה 22</div>
+            <div class="quiz-question-text">ההבדל בין "מדרש יוצר" ל"מדרש מקיים" הוא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מדרש יוצר נכתב בארץ ישראל ומדרש מקיים נכתב בבבל</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מדרש יוצר עוסק בסיפורים ומדרש מקיים עוסק בהלכות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>מדרש יוצר יוצר הלכה חדשה מהפסוק, ומדרש מקיים מחפש אסמכתא (תמיכה) להלכה קיימת</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מדרש יוצר מחדש פסוקים ומדרש מקיים משמר את הנוסח המקורי</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb22">מדרש יוצר = ההלכה באמת נלמדת מהפסוק; מדרש מקיים = ההלכה כבר ידועה והפסוק רק אסמכתא.</div>
+        </div>
+
+        <!-- Q23 -->
+        <div class="quiz-question" id="q23" data-correct="ב">
+            <div class="quiz-question-number">שאלה 23</div>
+            <div class="quiz-question-text">ייבום וחליצה הם:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>שני סוגי גט (גט רגיל וגט מעושה)</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>ייבום = נישואי אח המת לאלמנתו שלא הניחה ילדים; חליצה = טקס שחרור מחובת ייבום</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>שני שלבים בטקס הנישואין — קידושין ונישואין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>ייבום = גירושין בכפייה; חליצה = גירושין בהסכמה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb23">ייבום: חובה על אח המת לשאת את אלמנתו (אם לא הניחה ילדים). חליצה: טקס שמשחרר מחובה זו.</div>
+        </div>
+
+        <!-- Q24 -->
+        <div class="quiz-question" id="q24" data-correct="ד">
+            <div class="quiz-question-number">שאלה 24</div>
+            <div class="quiz-question-text">התוספתא היא:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>פירוש על התלמוד הבבלי שנכתב על ידי התוספות</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>שם כולל לכל הברייתות המפוזרות בתלמוד</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>תרגום ארמי של המשנה</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>קובץ מקביל למשנה מתקופת התנאים, שמרחיב ומשלים את המשנה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb24">התוספתא ("תוספת") היא קובץ תנאי מקביל למשנה — מרחיבה ומוסיפה פרטים. "התוספות" הם דבר אחר לגמרי.</div>
+        </div>
+
+        <!-- Q25 -->
+        <div class="quiz-question" id="q25" data-correct="א">
+            <div class="quiz-question-number">שאלה 25</div>
+            <div class="quiz-question-text">"דין רודף" במשפט העברי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>מתיר להרוג אדם הרודף אחר חברו להורגו — כדי להציל את הנרדף</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מחייב את הרודף לפצות את הנרדף על הפגיעה הנפשית</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>חל רק על רודפים שהם גויים ולא על יהודים</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מחייב את בית הדין לרדוף אחרי עבריינים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb25">דין רודף: חובה להציל נרדף — אפילו בחיי הרודף. מקור: "לא תעמוד על דם רעך".</div>
+        </div>
+
+        <!-- Q26 -->
+        <div class="quiz-question" id="q26" data-correct="ב">
+            <div class="quiz-question-number">שאלה 26</div>
+            <div class="quiz-question-text">דיני בושת (פיצוי על השפלה) במשפט העברי מחושבים לפי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>סכום קבוע ואחיד לכל אדם — ללא הבחנה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>מעמדו של המבייש ומעמדו של המתבייש — "הכל לפי המבייש והמתבייש"</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>חומרת הפגיעה הפיזית בלבד</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>מספר העדים שראו את האירוע</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb26">דיני בושת הם יחסיים — תלויים במי המבייש ומי המתבייש. גישה מנוגדת לקביעת סכום אחיד.</div>
+        </div>
+
+        <!-- Q27 -->
+        <div class="quiz-question" id="q27" data-correct="ג">
+            <div class="quiz-question-number">שאלה 27</div>
+            <div class="quiz-question-text">הרמב"ם צפה ביקורת על ספרו ותיאר ארבעה סוגי קוראים שיקבלו אותו בשלילה:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>אשכנזים, ספרדים, תימנים וצפון-אפריקאים</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>תלמידי חכמים, דיינים, ראשי ישיבות ורבני קהילות</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>רשע מקנא, עם הארץ פתי, טירון בעל הזיות, וחסיד קופא על שמריו</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>קראים, צדוקים, שומרונים וכיתות מדבר יהודה</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb27">הרמב"ם באיגרותיו תיאר ארבעה סוגי מבקרים, אך האמין: "בלי ספק יבוא גם לידי השרידים" שיכירו בערך הספר.</div>
+        </div>
+
+        <!-- Q28 -->
+        <div class="quiz-question" id="q28" data-correct="ד">
+            <div class="quiz-question-number">שאלה 28</div>
+            <div class="quiz-question-text">דוגמת הקידושין ממחישה את הבעיה בשיטת הרמב"ם כי:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>הרמב"ם לא עסק בדיני קידושין כלל</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>הרמב"ם הביא שלוש דעות ולא הכריע ביניהן</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>הרמב"ם טעה בהבנת המשנה בנושא קידושין</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>הרמב"ם פסק לפי דעה מחמירה אחת בלי לחשוף שיש מחלוקת ודעות מקילות</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb28">הרמב"ם בחר בדעה אחת (מחמירה) ולא גילה שיש ספקטרום הלכתי — הקורא לא יודע שיש אפשרויות אחרות.</div>
+        </div>
+
+        <!-- Q29 -->
+        <div class="quiz-question" id="q29" data-correct="ב">
+            <div class="quiz-question-number">שאלה 29</div>
+            <div class="quiz-question-text">תקופת האמוראים (כ-200–500 לספירה) מאופיינת בעיקר ב:</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>עריכת המשנה ומדרשי ההלכה</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>עריכת התלמוד הירושלמי (א"י) והבבלי (בבל) — פירוש ודיון על המשנה</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>כתיבת ספרי הפוסקים כמו הרי"ף והרמב"ם</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>חתימת ספרי השו"ת הראשונים</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb29">האמוראים פירשו ודנו על המשנה — התוצר: שני התלמודים (ירושלמי ובבלי).</div>
+        </div>
+
+        <!-- Q30 -->
+        <div class="quiz-question" id="q30" data-correct="ג">
+            <div class="quiz-question-number">שאלה 30</div>
+            <div class="quiz-question-text">מי מהבאים אינו שייך לתקופת התנאים?</div>
+            <div class="quiz-options">
+                <div class="quiz-option" data-value="א" onclick="selectOption(this)"><span class="quiz-option-letter">א</span><span>רבי עקיבא</span></div>
+                <div class="quiz-option" data-value="ב" onclick="selectOption(this)"><span class="quiz-option-letter">ב</span><span>רבי ישמעאל</span></div>
+                <div class="quiz-option" data-value="ג" onclick="selectOption(this)"><span class="quiz-option-letter">ג</span><span>רב אשי</span></div>
+                <div class="quiz-option" data-value="ד" onclick="selectOption(this)"><span class="quiz-option-letter">ד</span><span>רבי מאיר</span></div>
+            </div>
+            <div class="quiz-feedback" id="fb30">רב אשי הוא אמורא (עורך התלמוד הבבלי). רבי עקיבא, רבי ישמעאל ורבי מאיר — כולם תנאים.</div>
+        </div>
+
+        <button class="quiz-btn submit-btn" id="submit-btn" onclick="submitQuiz()">בדוק תשובות</button>
+
+        <div class="quiz-score" id="score-section">
+            <h3>תוצאה</h3>
+            <div class="score-number" id="score-number">0 / 30</div>
+            <div class="score-label" id="score-label"></div>
+            <div class="score-bar"><div class="score-fill" id="score-fill"></div></div>
+            <button class="quiz-btn reset-btn" onclick="resetQuiz()">נסו שוב</button>
+        </div>
+
+    </main>
+</div>
+
+<script src="nav.js"></script>
+<script>
+function selectOption(el) {
+    var q = el.closest('.quiz-question');
+    if (q.classList.contains('answered-correct') || q.classList.contains('answered-wrong')) return;
+    q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected'); });
+    el.classList.add('selected');
+    var total = document.querySelectorAll('.quiz-question').length;
+    var answered = document.querySelectorAll('.quiz-option.selected').length;
+    document.getElementById('progress-fill').style.width = (answered / total * 100) + '%';
+    document.getElementById('progress-text').textContent = answered + ' / ' + total;
+}
+function submitQuiz() {
+    var qs = document.querySelectorAll('.quiz-question');
+    var score = 0;
+    qs.forEach(function(q) {
+        var correct = q.getAttribute('data-correct');
+        var sel = q.querySelector('.quiz-option.selected');
+        var fb = q.querySelector('.quiz-feedback');
+        q.querySelectorAll('.quiz-option').forEach(function(o) {
+            o.classList.add('disabled');
+            if (o.getAttribute('data-value') === correct) o.classList.add('correct');
+        });
+        if (sel && sel.getAttribute('data-value') === correct) {
+            score++;
+            q.classList.add('answered-correct');
+            if (fb) fb.classList.add('correct', 'show');
+        } else {
+            if (sel) sel.classList.add('wrong');
+            q.classList.add('answered-wrong');
+            if (fb) fb.classList.add('wrong', 'show');
+        }
+    });
+    document.getElementById('submit-btn').style.display = 'none';
+    var ss = document.getElementById('score-section');
+    ss.classList.add('show');
+    document.getElementById('score-number').textContent = score + ' / ' + qs.length;
+    var pct = Math.round(score / qs.length * 100);
+    document.getElementById('score-label').textContent = pct + '%' + (pct >= 85 ? ' — מצוין!' : pct >= 70 ? ' — טוב מאוד!' : pct >= 55 ? ' — לא רע, כדאי לחזור על החומר' : ' — מומלץ לחזור על החומר');
+    setTimeout(function() { document.getElementById('score-fill').style.width = pct + '%'; }, 100);
+    ss.scrollIntoView({ behavior: 'smooth' });
+}
+function resetQuiz() {
+    document.querySelectorAll('.quiz-question').forEach(function(q) {
+        q.classList.remove('answered-correct', 'answered-wrong');
+        q.querySelectorAll('.quiz-option').forEach(function(o) { o.classList.remove('selected', 'correct', 'wrong', 'disabled'); });
+        var fb = q.querySelector('.quiz-feedback');
+        if (fb) fb.classList.remove('show', 'correct', 'wrong');
+    });
+    document.getElementById('score-section').classList.remove('show');
+    document.getElementById('submit-btn').style.display = '';
+    document.getElementById('score-fill').style.width = '0%';
+    document.getElementById('progress-fill').style.width = '0%';
+    document.getElementById('progress-text').textContent = '0 / ' + document.querySelectorAll('.quiz-question').length;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
