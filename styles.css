@@ -69,10 +69,12 @@ body {
     top: 0;
     right: 0;
     height: 100vh;
+    height: 100dvh;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     z-index: 100;
     transition: transform 0.3s ease;
-    padding-bottom: 30px;
+    padding-bottom: 80px;
 }
 
 .sidebar-header {
@@ -118,6 +120,29 @@ body {
     border-right-color: var(--secondary);
     color: white;
     font-weight: 600;
+}
+
+.sidebar-nav .nav-unit {
+    display: block;
+    padding: 6px 20px;
+    color: var(--secondary-light);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 400;
+    border-right: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.sidebar-nav .nav-unit:hover {
+    background: rgba(255,255,255,0.08);
+    color: var(--secondary);
+}
+
+.sidebar-nav .nav-unit.active {
+    background: rgba(255,255,255,0.1);
+    border-right-color: var(--secondary);
+    color: var(--secondary);
+    font-weight: 500;
 }
 
 .sidebar-nav .nav-section {
@@ -553,7 +578,7 @@ strong {
 
     .main-content {
         margin-right: 0;
-        padding: 20px 16px 60px;
+        padding: 20px 16px 120px;
     }
 
     .chapter-header {
@@ -661,6 +686,37 @@ strong {
     border-right-color: var(--secondary);
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     transform: translateY(-1px);
+}
+
+.unit-card {
+    display: block;
+    background: var(--highlight-bg);
+    border: 1px solid var(--highlight-border);
+    border-radius: 8px;
+    padding: 10px 22px;
+    text-decoration: none;
+    color: var(--text);
+    border-right: 4px solid var(--secondary);
+    transition: all 0.2s ease;
+}
+
+.unit-card:hover {
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    transform: translateY(-1px);
+}
+
+.unit-card .card-number {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--secondary);
+    letter-spacing: 1px;
+    margin-bottom: 1px;
+}
+
+.unit-card .card-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-light);
 }
 
 .chapter-card .card-number {
