@@ -41,6 +41,8 @@ const CHAPTERS = [
     { type: 'exam', id: 'e02', file: 'exam02.html', title: 'מבחן 2 — מהרמב"ם אל פדיון שבויים' },
     { type: 'exam', id: 'e03', file: 'exam03.html', title: 'מבחן 3 — פורמליזם ודיני יושר' },
     { type: 'exam', id: 'e04', file: 'exam04.html', title: 'מבחן 4 — סמכות חכמים ומחלוקות' },
+    // סיכום לבחינה
+    { type: 'exam', id: 'summary', file: 'study-summary.html', title: 'סיכום לבחינה — כל החומר' },
 ];
 
 function toggleSidebar() {
